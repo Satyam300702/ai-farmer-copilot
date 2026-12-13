@@ -30,3 +30,5 @@ numpy==2.5.2
 pydantic==2.13.5
 python-dotenv==1.2.3
 requests==2.34.2
+
+huggingface-hub==1.33.0
