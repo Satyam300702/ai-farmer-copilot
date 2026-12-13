@@ -1,0 +1,94 @@
+﻿.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.deepeval/
+.fastapi/
+.3/
+.vscode/
+
+*.db
+*.sqlite
+*.sqlite3
+
+chroma_db/
+vector_database/
+rag_injection_test_db/
+rag_misinformation_test_db/
+
+uploads/*
+!uploads/.gitkeep
+
+*.log
+.DS_Store
+Thumbs.db
+
+# ML model files (host separately)
+*.keras
+*.h5
+*.hdf5
+
+# Local datasets and generated evaluation outputs
+evaluation_results/
+
+# Python environment and packaging
+.python-version
+.python_history
+pip-wheel-metadata/
+build/
+dist/
+*.egg-info/
+
+# Local IDE and OS files
+.idea/
+.vs/
+.vscode/
+
+# TensorFlow and ML cache
+.keras/
+.torch/
+huggingface_cache/
+transformers_cache/
+
+# Temporary and backup files
+*.bak
+*.tmp
+tempCodeRunnerFile.py
+
+# Local test images and generated artifacts
+latency_results.csv
+
+# Evaluation datasets and generated reports
+evaluation_data/
+deep_eval/.fastapi/
+deep_eval/results/
+deep_eval/retrieval_eval_results.json
+regression/results/
+
+# RAG debug and temporary files
+rag/debug_*.py
+rag/test_*.py
+rag/tempCodeRunnerFile.py
+rag/latency.json
+
+# Vision test images
+vision/images*.jpg
+vision/images*.jpeg
+vision/images*.png
+
+# Generated local artifacts
+latency_results*.csv
+
+# Experimental caching scripts
+caching/
+
+# Backup files
+streamlitapp_backup.py
+
+# Backup files
+streamlitapp_backup.py

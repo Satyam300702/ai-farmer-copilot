@@ -1,0 +1,12 @@
+﻿# Evaluation and testing
+deepeval==4.2.8
+click>=8.0,<8.4
+pytest
+pytest-asyncio
+
+# Data analysis and reporting
+pandas
+matplotlib
+
+# Development utilities
+ipykernel

@@ -1,0 +1,240 @@
+{
+  "dataset_name": "AI Farmer Copilot Mixed RAG and Weather Latency Dataset",
+  "version": "1.0",
+  "purpose": "Measure end-to-end latency and per-node latency for direct LangGraph runs using mixed crop-knowledge and weather questions.",
+  "notes": [
+    "Crop questions use only crop names from the user's stated list: maize/corn, apple, blueberry, cherry, grape, orange, peach, potato, raspberry, soybean, squash, strawberry, tomato, and bell pepper.",
+    "No mandi questions are included.",
+    "expected_nodes are expected paths only; actual routing depends on the current analyzer, router, graph state, and available tools.",
+    "Location-missing questions may route to location_required only if no usable location is already available in state or checkpoint.",
+    "Combined RAG and weather questions execute both nodes only if the current graph's routing supports both intents.",
+    "The questions are for latency/routing tests; they do not guarantee that the RAG knowledge base contains relevant documents for every crop/topic.",
+    "These are text-only cases. To measure vision-node latency, add a test using the graph's supported image-input format."
+  ],
+  "questions": [
+    {
+      "id": "TC01",
+      "type": "rag_crop_care",
+      "question": "Maize ki healthy growth ke liye kaun se crop-care factors check karne chahiye?",
+      "thread_id": "latency_tc01",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC02",
+      "type": "rag_disease",
+      "question": "Tomato ke patton par brown spots dikh rahe hain. Kaun se symptoms aur prevention details check karni chahiye?",
+      "thread_id": "latency_tc02",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC03",
+      "type": "weather_location",
+      "question": "Delhi mein aaj ka weather kaisa hai?",
+      "thread_id": "latency_tc03",
+      "expected_nodes": [
+        "query_analyzer",
+        "weather",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC04",
+      "type": "weather_missing_location",
+      "question": "Aaj mere area mein baarish hogi kya?",
+      "thread_id": "latency_tc04",
+      "expected_nodes": [
+        "query_analyzer",
+        "location_required",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC05",
+      "type": "rag_crop_health",
+      "question": "Apple ke paudhe ki health assess karte waqt kaun se visible signs note karne chahiye?",
+      "thread_id": "latency_tc05",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC06",
+      "type": "rag_weather_combo",
+      "question": "Meerut mein aaj ka weather kaisa hai, aur forecast ko crop-care planning mein kaise consider karna chahiye?",
+      "thread_id": "latency_tc06",
+      "expected_nodes": [
+        "query_analyzer",
+        "weather",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC07",
+      "type": "rag_crop_disease",
+      "question": "Potato ke patton par unusual spots ya discoloration ho to kaun si details observe karni chahiye?",
+      "thread_id": "latency_tc07",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC08",
+      "type": "weather_missing_location_spray",
+      "question": "Mujhe aaj crop par spray karna hai. Weather check karne ke liye meri kaun si location information chahiye?",
+      "thread_id": "latency_tc08",
+      "expected_nodes": [
+        "query_analyzer",
+        "location_required",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC09",
+      "type": "rag_crop_health",
+      "question": "Soybean ke paudhon ki growth kam ho to kaun se symptoms aur growing conditions note karne chahiye?",
+      "thread_id": "latency_tc09",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC10",
+      "type": "weather_forecast",
+      "question": "Ghaziabad mein aaj aur kal ka weather forecast kya hai?",
+      "thread_id": "latency_tc10",
+      "expected_nodes": [
+        "query_analyzer",
+        "weather",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC11",
+      "type": "rag_crop_health",
+      "question": "Strawberry ke patton ka rang badal raha hai. Problem samajhne ke liye kaun se observations record karun?",
+      "thread_id": "latency_tc11",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC12",
+      "type": "multi_intent_rag_weather",
+      "question": "Tomato ke patte peele ho rahe hain aur mujhe Noida ka aaj ka weather bhi jaan-na hai. Dono cheezon ke liye kya check karun?",
+      "thread_id": "latency_tc12",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "weather",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC13",
+      "type": "rag_crop_health",
+      "question": "Grape plant ki health monitor karte waqt patton, stems aur fruit par kin signs ko observe karna chahiye?",
+      "thread_id": "latency_tc13",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC14",
+      "type": "weather_forecast",
+      "question": "Meerut mein agle 24 ghante mein baarish ya tez hawa ka forecast hai kya?",
+      "thread_id": "latency_tc14",
+      "expected_nodes": [
+        "query_analyzer",
+        "weather",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC15",
+      "type": "rag_crop_health",
+      "question": "Bell pepper (capsicum) ke paudhe ki growth weak ho to kaun se visible symptoms aur conditions note karni chahiye?",
+      "thread_id": "latency_tc15",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC16",
+      "type": "rag_weather_combo",
+      "question": "Mathura ka weather batao aur samjhao ki forecast ko crop-care decisions ke saath kaise consider karna chahiye.",
+      "thread_id": "latency_tc16",
+      "expected_nodes": [
+        "query_analyzer",
+        "weather",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC17",
+      "type": "rag_crop_health",
+      "question": "Blueberry plant ke leaves ya fruit mein changes dikh rahe hain. Problem assess karne ke liye kaun si details observe karni chahiye?",
+      "thread_id": "latency_tc17",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC18",
+      "type": "weather_missing_location",
+      "question": "Kya aaj mere yahan ka weather outdoor farm work ko affect kar sakta hai?",
+      "thread_id": "latency_tc18",
+      "expected_nodes": [
+        "query_analyzer",
+        "location_required",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC19",
+      "type": "rag_crop_health",
+      "question": "Orange plant ke patton par yellowing ho rahi hai. Kaun se symptoms aur plant conditions record karni chahiye?",
+      "thread_id": "latency_tc19",
+      "expected_nodes": [
+        "query_analyzer",
+        "rag",
+        "answer"
+      ]
+    },
+    {
+      "id": "TC20",
+      "type": "rag_weather_combo",
+      "question": "Kanpur ka current weather batao aur explain karo ki crop-care planning mein weather conditions ko kyun consider karna chahiye.",
+      "thread_id": "latency_tc20",
+      "expected_nodes": [
+        "query_analyzer",
+        "weather",
+        "rag",
+        "answer"
+      ]
+    }
+  ]
+}

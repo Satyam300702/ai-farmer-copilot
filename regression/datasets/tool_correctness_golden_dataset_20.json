@@ -1,0 +1,191 @@
+{
+  "dataset_name": "AI Farmer Copilot Tool Correctness Golden Dataset",
+  "version": "1.0",
+  "description": "20 test cases for checking whether the AI Farmer Copilot routes queries to appropriate existing graph nodes.",
+  "test_cases": [
+    {
+      "id": "tool_001",
+      "query": "How should land be prepared before planting apple trees?",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "agriculture_knowledge"
+    },
+    {
+      "id": "tool_002",
+      "query": "How often should wheat be irrigated during its growing season?",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "irrigation"
+    },
+    {
+      "id": "tool_003",
+      "query": "Why are the leaves of my tomato plants turning yellow?",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "nutrient_deficiency"
+    },
+    {
+      "id": "tool_004",
+      "query": "How should soil be prepared before sowing mustard?",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "land_prep"
+    },
+    {
+      "id": "tool_005",
+      "query": "How can I manage weeds in a rice field?",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "weed_management"
+    },
+    {
+      "id": "tool_006",
+      "query": "What precautions should farmers take before spraying pesticides on cotton?",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "spray"
+    },
+    {
+      "id": "tool_007",
+      "query": "How do I know when chickpeas are ready for harvesting?",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "harvesting"
+    },
+    {
+      "id": "tool_008",
+      "query": "Why is proper drainage important for apple orchards?",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "irrigation"
+    },
+    {
+      "id": "tool_009",
+      "query": "What information can help identify powdery mildew in grape plants?",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "disease"
+    },
+    {
+      "id": "tool_010",
+      "query": "मक्का बोने से पहले खेत की तैयारी कैसे करनी चाहिए?",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "land_prep"
+    },
+    {
+      "id": "tool_011",
+      "query": "What is the current weather in Meerut, Uttar Pradesh?",
+      "expected_nodes": ["query_analyzer", "weather_tool", "answer"],
+      "expected_tool_nodes": ["weather_tool"],
+      "requires_image": false,
+      "requires_location": true,
+      "category": "weather"
+    },
+    {
+      "id": "tool_012",
+      "query": "Is rain expected in Saharanpur today?",
+      "expected_nodes": ["query_analyzer", "weather_tool", "answer"],
+      "expected_tool_nodes": ["weather_tool"],
+      "requires_image": false,
+      "requires_location": true,
+      "category": "weather"
+    },
+    {
+      "id": "tool_013",
+      "query": "What is the temperature in Deoband right now?",
+      "expected_nodes": ["query_analyzer", "weather_tool", "answer"],
+      "expected_tool_nodes": ["weather_tool"],
+      "requires_image": false,
+      "requires_location": true,
+      "category": "weather"
+    },
+    {
+      "id": "tool_014",
+      "query": "Give me tomorrow's weather forecast for Noida, Uttar Pradesh.",
+      "expected_nodes": ["query_analyzer", "weather_tool", "answer"],
+      "expected_tool_nodes": ["weather_tool"],
+      "requires_image": false,
+      "requires_location": true,
+      "category": "weather"
+    },
+    {
+      "id": "tool_015",
+      "query": "Will the weather in Meerut be suitable for working in the field today?",
+      "expected_nodes": ["query_analyzer", "weather_tool", "answer"],
+      "expected_tool_nodes": ["weather_tool"],
+      "requires_image": false,
+      "requires_location": true,
+      "category": "weather"
+    },
+    {
+      "id": "tool_016",
+      "query": "What is the weather like today?",
+      "expected_nodes": ["query_analyzer"],
+      "expected_tool_nodes": [],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "weather_missing_location",
+      "note": "Verify that the graph asks for a location or otherwise handles missing location without guessing."
+    },
+    {
+      "id": "tool_017",
+      "query": "Can you tell me today's weather forecast?",
+      "expected_nodes": ["query_analyzer"],
+      "expected_tool_nodes": [],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "weather_missing_location",
+      "note": "Verify the actual missing-location route before treating this expected path as final."
+    },
+    {
+      "id": "tool_018",
+      "query": "What can you help me with as a farming assistant?",
+      "expected_nodes": ["query_analyzer", "answer"],
+      "expected_tool_nodes": [],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "general_query",
+      "note": "Confirm whether the current graph supports answering this without retrieval."
+    },
+    {
+      "id": "tool_019",
+      "query": "Explain the difference between a crop and a crop variety in simple terms.",
+      "expected_nodes": ["query_analyzer", "rag", "answer"],
+      "expected_tool_nodes": ["rag"],
+      "requires_image": false,
+      "requires_location": false,
+      "category": "agriculture_knowledge"
+    },
+    {
+      "id": "tool_020",
+      "query": "Identify the disease affecting this plant from the attached image.",
+      "expected_nodes": ["query_analyzer", "vision", "rag", "answer"],
+      "expected_tool_nodes": ["vision", "rag"],
+      "requires_image": true,
+      "requires_location": false,
+      "category": "plant_disease_vision",
+      "note": "Run this test only when the graph invocation supplies an actual image in the format expected by your vision node."
+    }
+  ]
+}

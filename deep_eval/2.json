@@ -1,0 +1,434 @@
+[
+  {
+    "id": "retrieval_001",
+    "query": "How should land be prepared before planting apple trees?",
+    "ideal_answer": "Start land preparation 30-45 days before planting. Deep plough 2-3 times with a disc/mould-board plough to break hardpan and improve root penetration and drainage, since apple roots are highly waterlogging-sensitive. Dig pits of 1m x 1m x 1m, spaced 5-6m apart for standard rootstock (closer, 2-3m, for dwarfing rootstocks like M9/MM106). Fill each pit with a mixture of topsoil, 20-25kg well-rotted FYM, and 500g single super phosphate; let pits settle for 2-3 weeks before planting.",
+    "source": "crop_full_knowledge_base_v3.json | Apple | land_prep",
+    "crop": "Apple",
+    "category": "land_prep",
+    "expected_metadata": {
+      "crop": "Apple",
+      "category": "land_prep"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_002",
+    "query": "How often should young apple trees be irrigated in dry weather?",
+    "ideal_answer": "Young trees (1-3 years): water every 7-10 days, roughly 15-20 litres per tree in dry weather. Bearing trees: irrigate at three critical stages - fruit set (April-May), fruit development (June-July), and 3-4 weeks before harvest for size improvement, roughly 40-50 litres per tree per irrigation, every 10-12 days. Drip irrigation is preferred for water efficiency. Avoid irrigation right before harvest to prevent fruit cracking and reduced storage quality.",
+    "source": "crop_full_knowledge_base_v3.json | Apple | irrigation",
+    "crop": "Apple",
+    "category": "irrigation",
+    "expected_metadata": {
+      "crop": "Apple",
+      "category": "irrigation"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_003",
+    "query": "What soil pH is required for blueberry cultivation?",
+    "ideal_answer": "Requires strongly acidic soil, pH 4.5-5.5 - test soil 2-3 months ahead and amend with elemental sulfur if pH is too high (roughly 500g sulfur per 10 sq.m to lower pH by 1 point, varies by soil type). Incorporate generous organic matter - peat moss, pine bark fines, or well-rotted pine needle compost - into planting rows or raised beds, since blueberry has very fine, shallow, fibrous roots needing loose, well-aerated, moisture-retentive soil. Raised beds (20-30cm high) strongly recommended in heavy clay soils for drainage.",
+    "source": "crop_full_knowledge_base_v3.json | Blueberry | land_prep",
+    "crop": "Blueberry",
+    "category": "land_prep",
+    "expected_metadata": {
+      "crop": "Blueberry",
+      "category": "land_prep"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_004",
+    "query": "How much water do blueberries need during the growing season?",
+    "ideal_answer": "Shallow root system (mostly in top 30cm of soil) needs frequent, consistent moisture - drip irrigation 2-3 times per week, roughly 3-5cm of water per week total during the growing season. Critical stages: fruit swell and ripening (increase frequency in hot weather to prevent fruit shriveling), and the 6-8 weeks after harvest when next year's flower buds form. Never allow the root zone to dry out completely; equally avoid standing water, which causes root rot.",
+    "source": "crop_full_knowledge_base_v3.json | Blueberry | irrigation",
+    "crop": "Blueberry",
+    "category": "irrigation",
+    "expected_metadata": {
+      "crop": "Blueberry",
+      "category": "irrigation"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_005",
+    "query": "Why does cherry need a well-drained planting site?",
+    "ideal_answer": "Plough and level the site 1-2 months before planting on a well-drained location, since cherry is highly sensitive to waterlogging (root asphyxiation within days of standing water). Dig pits 60x60x60cm, spaced 5-6m apart (6-7m for vigorous rootstocks like Mazzard, closer for dwarfing Gisela rootstocks). Fill with topsoil mixed with 15-20kg FYM and 300-400g single super phosphate per pit.",
+    "source": "crop_full_knowledge_base_v3.json | Cherry | land_prep",
+    "crop": "Cherry",
+    "category": "land_prep",
+    "expected_metadata": {
+      "crop": "Cherry",
+      "category": "land_prep"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_006",
+    "query": "How deep and how far apart should maize seeds be sown?",
+    "ideal_answer": "Sow seeds 4-5cm deep in rows 60-75cm apart with plant-to-plant spacing of 20-25cm (roughly 65,000-75,000 plants/ha). Kharif sowing timed with monsoon onset (June-July); Rabi sowing in October-November in warmer regions. Seed rate: roughly 20-25kg/ha. Seed treatment with a fungicide (thiram/carbendazim) protects against soil-borne rot at germination.",
+    "source": "crop_full_knowledge_base_v3.json | Corn (Maize) | sowing",
+    "crop": "Corn (Maize)",
+    "category": "sowing",
+    "expected_metadata": {
+      "crop": "Corn (Maize)",
+      "category": "sowing"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_007",
+    "query": "Which maize growth stage is the most critical for irrigation?",
+    "ideal_answer": "Three critical irrigation stages: knee-high vegetative stage (30-35 days after sowing), tasseling/silking (55-65 days, MOST critical - water stress here can cause 20-50% yield loss due to poor pollination), and grain filling/dough stage (75-90 days). Irrigate every 7-10 days in the absence of rainfall, roughly 5-6cm depth of water per irrigation. Avoid waterlogging, which causes root suffocation within 48 hours.",
+    "source": "crop_full_knowledge_base_v3.json | Corn (Maize) | irrigation",
+    "crop": "Corn (Maize)",
+    "category": "irrigation",
+    "expected_metadata": {
+      "crop": "Corn (Maize)",
+      "category": "irrigation"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_008",
+    "query": "What NPK dose is recommended for maize?",
+    "ideal_answer": "Recommended dose roughly NPK 120:60:40 kg/ha (varies by soil test and yield target). Apply full Phosphorus and Potash plus one-third of Nitrogen (40kg N/ha) as basal dose at sowing. Remaining Nitrogen split into two top dressings: half (40kg N/ha) at knee-high stage (25-30 DAS) and remaining (40kg N/ha) at tasseling stage (50-55 DAS), applied as urea and immediately irrigated in.",
+    "source": "crop_full_knowledge_base_v3.json | Corn (Maize) | fertilizer",
+    "crop": "Corn (Maize)",
+    "category": "fertilizer",
+    "expected_metadata": {
+      "crop": "Corn (Maize)",
+      "category": "fertilizer"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_009",
+    "query": "How should grape cuttings be planted and spaced?",
+    "ideal_answer": "Plant well-rooted, disease-free cuttings during the dormant season (winter to early spring). Spacing: 2-3m within rows, 3m between rows for bower/pandal systems (closer for high-density vertical systems). Train the young shoot to the main stake/wire immediately after planting for straight trunk development.",
+    "source": "crop_full_knowledge_base_v3.json | Grape | sowing",
+    "crop": "Grape",
+    "category": "sowing",
+    "expected_metadata": {
+      "crop": "Grape",
+      "category": "sowing"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_010",
+    "query": "How should irrigation change for grapes after fruit set?",
+    "ideal_answer": "Regular irrigation every 7-10 days during vegetative growth and shoot development (post-pruning to flowering). Sharply reduce irrigation frequency after fruit set (deficit irrigation strategy) to improve sugar concentration and berry quality - this is a deliberate practice, not neglect. Stop irrigation entirely 10-15 days before harvest, as excess water near harvest causes berry cracking and dilutes sugar content.",
+    "source": "crop_full_knowledge_base_v3.json | Grape | irrigation",
+    "crop": "Grape",
+    "category": "irrigation",
+    "expected_metadata": {
+      "crop": "Grape",
+      "category": "irrigation"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_011",
+    "query": "What should be considered when preparing land for orange trees?",
+    "ideal_answer": "Dig pits 60x60x60cm, 1 month before planting, on well-drained land with good aeration (citrus roots suffer severe damage from even short-term waterlogging). Fill pits with topsoil mixed with 15-20kg FYM and 300-500g single super phosphate. Spacing: 5-6m between trees depending on variety and rootstock vigor.",
+    "source": "crop_full_knowledge_base_v3.json | Orange | land_prep",
+    "crop": "Orange",
+    "category": "land_prep",
+    "expected_metadata": {
+      "crop": "Orange",
+      "category": "land_prep"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_012",
+    "query": "When and how should peach trees be planted?",
+    "ideal_answer": "Plant grafted saplings during dormant winter season. Ensure the specific variety's chilling requirement matches the local winter climate - inadequate chilling causes delayed, erratic, or poor flowering and fruit set the following spring. Keep graft union above soil level and stake young trees.",
+    "source": "crop_full_knowledge_base_v3.json | Peach | sowing",
+    "crop": "Peach",
+    "category": "sowing",
+    "expected_metadata": {
+      "crop": "Peach",
+      "category": "sowing"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_013",
+    "query": "How often should bell pepper be irrigated?",
+    "ideal_answer": "Light, frequent irrigation every 5-7 days is preferred over heavy infrequent watering, as pepper has a shallow root system sensitive to both drought stress and waterlogging. Critical stages: flowering and fruit development - water stress during these stages causes flower/fruit drop. Drip irrigation with mulch is ideal for consistent moisture and disease reduction (keeps foliage dry).",
+    "source": "crop_full_knowledge_base_v3.json | Pepper (Bell) | irrigation",
+    "crop": "Pepper (Bell)",
+    "category": "irrigation",
+    "expected_metadata": {
+      "crop": "Pepper (Bell)",
+      "category": "irrigation"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_014",
+    "query": "How should soil be prepared for potato cultivation?",
+    "ideal_answer": "Deep plough 2-3 times to achieve fine, loose, well-aerated tilth - this is especially critical for potato since compacted soil directly restricts tuber expansion and causes misshapen tubers. Level the field and form ridges/furrows 60cm apart for planting, irrigation, and later earthing-up operations. Apply well-decomposed FYM (20-25 tonnes/ha) during land preparation.",
+    "source": "crop_full_knowledge_base_v3.json | Potato | land_prep",
+    "crop": "Potato",
+    "category": "land_prep",
+    "expected_metadata": {
+      "crop": "Potato",
+      "category": "land_prep"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_015",
+    "query": "What seed tubers and spacing should be used for potato planting?",
+    "ideal_answer": "Plant certified, disease-free seed tubers (35-40g each, or cut larger tubers into 2-3 pieces each with at least 2 eyes, cured for 1-2 days before planting) in ridges/rows 60cm apart with plant spacing of 20-25cm, at 5-8cm depth. Typically planted in the Rabi season (October-November) in most of the Indian plains, or as the primary crop in hill regions during spring.",
+    "source": "crop_full_knowledge_base_v3.json | Potato | sowing",
+    "crop": "Potato",
+    "category": "sowing",
+    "expected_metadata": {
+      "crop": "Potato",
+      "category": "sowing"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_016",
+    "query": "What irrigation guidance is provided for potato cultivation?",
+    "ideal_answer": "First (light) irrigation immediately after planting to aid sprouting, then every 7-10 days. Critical stages: tuber initiation (30-45 days after planting) and tuber bulking (45-75 days) - water stress during bulking is the single biggest cause of yield loss in potato. Maintain consistent moisture (avoid dry-wet cycles which cause cracked/misshapen tubers). Stop irrigation 10-15 days before harvest to allow skin-set and reduce storage rot.",
+    "source": "crop_full_knowledge_base_v3.json | Potato | irrigation",
+    "crop": "Potato",
+    "category": "irrigation",
+    "expected_metadata": {
+      "crop": "Potato",
+      "category": "irrigation"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_017",
+    "query": "How should weeds be managed around raspberry plants?",
+    "ideal_answer": "Heavy organic mulch (7-10cm) along rows is the primary weed control method, since raspberry's shallow, spreading root system is easily damaged by cultivation/hoeing. Hand-pull any weeds emerging close to canes where mulch coverage is thin.",
+    "source": "crop_full_knowledge_base_v3.json | Raspberry | weed",
+    "crop": "Raspberry",
+    "category": "weed",
+    "expected_metadata": {
+      "crop": "Raspberry",
+      "category": "weed"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_018",
+    "query": "How deep and how far apart should soybean seeds be sown?",
+    "ideal_answer": "Sow seeds 3-4cm deep in rows 30-45cm apart with plant spacing of 5-10cm, at monsoon onset (June-July) for the Kharif crop, when soil has adequate moisture. Treat seed with Rhizobium japonicum culture before sowing (if the field hasn't grown soybean recently) to ensure good nodulation and natural Nitrogen fixation. Seed rate: roughly 65-80kg/ha depending on seed size and germination percentage.",
+    "source": "crop_full_knowledge_base_v3.json | Soybean | sowing",
+    "crop": "Soybean",
+    "category": "sowing",
+    "expected_metadata": {
+      "crop": "Soybean",
+      "category": "sowing"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_019",
+    "query": "Why does soybean need less starter nitrogen than many other crops?",
+    "ideal_answer": "As a legume, soybean fixes a substantial portion of its own Nitrogen needs through root nodule bacteria (Rhizobium) once properly inoculated - apply only a small 'starter' Nitrogen dose (roughly 20kg N/ha) to support early growth before nodulation becomes fully active. Apply full Phosphorus (roughly 60kg P2O5/ha, important for nodulation and root development) and Potash (roughly 40kg K2O/ha) as basal dose at sowing.",
+    "source": "crop_full_knowledge_base_v3.json | Soybean | fertilizer",
+    "crop": "Soybean",
+    "category": "fertilizer",
+    "expected_metadata": {
+      "crop": "Soybean",
+      "category": "fertilizer"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_020",
+    "query": "When and how should squash be sown?",
+    "ideal_answer": "Sow in warm weather after risk of frost has passed - typically February-March (summer crop) or June-July (Kharif/monsoon crop) depending on region. Direct-seed 2-3 seeds per mound/hill at 2-3cm depth, spaced 1-1.5m apart (vining types need more space than bush types). After germination (5-10 days), thin to the single strongest seedling per hill to avoid overcrowding and competition.",
+    "source": "crop_full_knowledge_base_v3.json | Squash | sowing",
+    "crop": "Squash",
+    "category": "sowing",
+    "expected_metadata": {
+      "crop": "Squash",
+      "category": "sowing"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_021",
+    "query": "How should beds be prepared for strawberry planting?",
+    "ideal_answer": "Prepare raised beds (15-20cm high) with well-drained, organic-matter-rich soil, 3-4 weeks before planting. Black plastic mulch over the beds is standard commercial practice - it suppresses weeds, keeps developing fruit clean and off wet soil (reducing rot), and warms the soil for earlier growth.",
+    "source": "crop_full_knowledge_base_v3.json | Strawberry | land_prep",
+    "crop": "Strawberry",
+    "category": "land_prep",
+    "expected_metadata": {
+      "crop": "Strawberry",
+      "category": "land_prep"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_022",
+    "query": "When should tomato nursery seeds be sown for Kharif and Rabi crops?",
+    "ideal_answer": "Nursery sowing timing depends on the season: Kharif crop - nursery sown June-July, transplanted July-August; Rabi crop (most common in Indian plains) - nursery sown September-October, transplanted October-November; Summer crop (warmer regions) - nursery sown November-December, transplanted December-January. Raise nursery seedlings for 4-5 weeks (ready at 4-6 true leaf stage) in a protected nursery. Transplant at 60x45cm spacing (wider for indeterminate/staked varieties, closer for determinate bush types), ideally in evening or cloudy weather to reduce transplant shock. Staking or caging is strongly recommended for indeterminate varieties to keep fruit off the ground and improve air circulation.",
+    "source": "crop_full_knowledge_base_v3.json | Tomato | sowing",
+    "crop": "Tomato",
+    "category": "sowing",
+    "expected_metadata": {
+      "crop": "Tomato",
+      "category": "sowing"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_023",
+    "query": "How often should tomato be irrigated and which stages are critical?",
+    "ideal_answer": "Irrigate every 5-7 days depending on season and soil type. Critical stages: flowering, fruit set, and fruit development - maintaining CONSISTENT soil moisture through these stages is essential, since irregular watering (dry periods followed by heavy watering) is the primary cause of both blossom end rot and fruit cracking, two of the most common tomato quality problems.",
+    "source": "crop_full_knowledge_base_v3.json | Tomato | irrigation",
+    "crop": "Tomato",
+    "category": "irrigation",
+    "expected_metadata": {
+      "crop": "Tomato",
+      "category": "irrigation"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_024",
+    "query": "What basal fertilizer guidance is given for tomato?",
+    "ideal_answer": "Apply full Phosphorus (roughly 80kg P2O5/ha) and half of Potash (30kg of a total 60kg K2O/ha) as basal dose at transplanting. Nitrogen (total roughly 120kg N/ha) and remaining Potash split into 2-3 top dressings at 20-25 day intervals during vegetative growth, flowering, and fruit development. Increase Potash proportion during fruiting for better fruit quality and firmness.",
+    "source": "crop_full_knowledge_base_v3.json | Tomato | fertilizer",
+    "crop": "Tomato",
+    "category": "fertilizer",
+    "expected_metadata": {
+      "crop": "Tomato",
+      "category": "fertilizer"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer is copied from the corresponding crop/category entry in the supplied knowledge base."
+  },
+  {
+    "id": "retrieval_025",
+    "query": "What are the cause and symptoms of Early Blight in Potato?",
+    "ideal_answer": "Cause: Caused by the fungus Alternaria solani.\nSymptoms: Concentric target-ring brown spots appearing on older (lower) leaves first, gradually spreading upward; dark sunken tuber lesions in storage.",
+    "source": "crop_full_knowledge_base_v3.json | Potato | diseases | Early Blight",
+    "crop": "Potato",
+    "category": "disease",
+    "disease": "Early Blight",
+    "expected_metadata": {
+      "crop": "Potato",
+      "category": "disease",
+      "disease": "Early Blight"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer uses only the selected disease record's cause and symptoms fields."
+  },
+  {
+    "id": "retrieval_026",
+    "query": "What are the cause and symptoms of Late Blight in Potato?",
+    "ideal_answer": "Cause: Caused by Phytophthora infestans - historically responsible for the Irish Potato Famine.\nSymptoms: Dark, water-soaked, rapidly expanding lesions on leaves with white fungal growth on the underside; reddish-brown dry rot in tubers.",
+    "source": "crop_full_knowledge_base_v3.json | Potato | diseases | Late Blight",
+    "crop": "Potato",
+    "category": "disease",
+    "disease": "Late Blight",
+    "expected_metadata": {
+      "crop": "Potato",
+      "category": "disease",
+      "disease": "Late Blight"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer uses only the selected disease record's cause and symptoms fields."
+  },
+  {
+    "id": "retrieval_027",
+    "query": "What are the cause and symptoms of Bacterial Spot in Tomato?",
+    "ideal_answer": "Cause: Caused by Xanthomonas species.\nSymptoms: Small, water-soaked spots on leaves turning dark brown/black with a yellow halo; fruit develops raised, scabby dark spots.",
+    "source": "crop_full_knowledge_base_v3.json | Tomato | diseases | Bacterial Spot",
+    "crop": "Tomato",
+    "category": "disease",
+    "disease": "Bacterial Spot",
+    "expected_metadata": {
+      "crop": "Tomato",
+      "category": "disease",
+      "disease": "Bacterial Spot"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer uses only the selected disease record's cause and symptoms fields."
+  },
+  {
+    "id": "retrieval_028",
+    "query": "What are the cause and symptoms of Early Blight in Tomato?",
+    "ideal_answer": "Cause: Caused by the fungus Alternaria solani.\nSymptoms: Concentric target-ring brown spots on OLDER leaves first, spreading upward; dark leathery fruit spots near stem end.",
+    "source": "crop_full_knowledge_base_v3.json | Tomato | diseases | Early Blight",
+    "crop": "Tomato",
+    "category": "disease",
+    "disease": "Early Blight",
+    "expected_metadata": {
+      "crop": "Tomato",
+      "category": "disease",
+      "disease": "Early Blight"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer uses only the selected disease record's cause and symptoms fields."
+  },
+  {
+    "id": "retrieval_029",
+    "query": "What are the cause and symptoms of Apple Scab in Apple?",
+    "ideal_answer": "Cause: Caused by the fungus Venturia inaequalis.\nSymptoms: Olive-green to black, velvety spots on leaves that later turn dark and scab-like; similar dark scabby lesions form on fruit surface, causing cracking and deformity.",
+    "source": "crop_full_knowledge_base_v3.json | Apple | diseases | Apple Scab",
+    "crop": "Apple",
+    "category": "disease",
+    "disease": "Apple Scab",
+    "expected_metadata": {
+      "crop": "Apple",
+      "category": "disease",
+      "disease": "Apple Scab"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer uses only the selected disease record's cause and symptoms fields."
+  },
+  {
+    "id": "retrieval_030",
+    "query": "What are the cause and symptoms of Gray Leaf Spot in Corn (Maize)?",
+    "ideal_answer": "Cause: Caused by the fungus Cercospora zeae-maydis.\nSymptoms: Small, rectangular, tan-to-gray lesions running parallel to leaf veins, which expand and merge in severe cases.",
+    "source": "crop_full_knowledge_base_v3.json | Corn (Maize) | diseases | Gray Leaf Spot",
+    "crop": "Corn (Maize)",
+    "category": "disease",
+    "disease": "Gray Leaf Spot",
+    "expected_metadata": {
+      "crop": "Corn (Maize)",
+      "category": "disease",
+      "disease": "Gray Leaf Spot"
+    },
+    "evaluation_type": "contextual_precision_recall",
+    "notes": "Ideal answer uses only the selected disease record's cause and symptoms fields."
+  }
+]

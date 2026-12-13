@@ -1,0 +1,212 @@
+[
+  {
+    "id": "g001",
+    "query": "What is an API?",
+    "ideal_answer": "API (Application Programming Interface) is a set of rules and protocols that allows different software applications to communicate with each other.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 165"
+  },
+  {
+    "id": "g002",
+    "query": "What is the restaurant waiter analogy for an API?",
+    "ideal_answer": "An API can be thought of as a waiter in a restaurant. The client tells the waiter what they want, the waiter communicates with the kitchen or server/database, and brings back the response.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 165"
+  },
+  {
+    "id": "g003",
+    "query": "What is FastAPI?",
+    "ideal_answer": "FastAPI is a modern, fast (high-performance) web framework for building APIs with Python 3.7+ based on standard Python type hints.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 165"
+  },
+  {
+    "id": "g004",
+    "query": "What are the roles of Starlette and Pydantic in FastAPI?",
+    "ideal_answer": "Starlette manages HTTP request and response handling, while Pydantic is used for data validation and ensures that incoming data matches the expected format.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 165"
+  },
+  {
+    "id": "g005",
+    "query": "What command is used to run a FastAPI application with Uvicorn?",
+    "ideal_answer": "The course uses the command uvicorn main:app --reload to start the server with live reload.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 55"
+  },
+  {
+    "id": "g006",
+    "query": "How is a basic FastAPI endpoint created?",
+    "ideal_answer": "A FastAPI application is initialized with app = FastAPI(), and an endpoint is defined using a route decorator such as @app.get(\"/\") with a function that returns a response.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 54"
+  },
+  {
+    "id": "g007",
+    "query": "What are the common HTTP methods used in APIs?",
+    "ideal_answer": "The HTTP methods covered are GET, POST, PUT, DELETE, and PATCH.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 109"
+  },
+  {
+    "id": "g008",
+    "query": "What is the difference between GET and POST requests?",
+    "ideal_answer": "GET is used to retrieve resources, while POST is used to create new resources.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 109"
+  },
+  {
+    "id": "g009",
+    "query": "What are path parameters in FastAPI?",
+    "ideal_answer": "Path parameters are dynamic segments of a URL path used to identify a specific resource.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 77"
+  },
+  {
+    "id": "g010",
+    "query": "What are query parameters in FastAPI?",
+    "ideal_answer": "Query parameters are optional key-value pairs appended to the end of a URL and are used to pass additional data to the server, such as for filtering, sorting, searching, and pagination.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 92"
+  },
+  {
+    "id": "g011",
+    "query": "What is the difference between path parameters and query parameters?",
+    "ideal_answer": "Path parameters are used to identify specific resources and are part of the URL path, while query parameters are used for filtering, sorting, searching, and pagination and are appended after the question mark.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, pages 77-78, 92-97"
+  },
+  {
+    "id": "g012",
+    "query": "What is a request body in FastAPI?",
+    "ideal_answer": "A request body is the portion of an HTTP request that contains data sent by the client to the server. It is typically used with POST and PUT to transmit structured data for creating or updating resources.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 110"
+  },
+  {
+    "id": "g013",
+    "query": "What is Pydantic?",
+    "ideal_answer": "Pydantic is a data validation library for Python that uses Python type annotations to validate data.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 114"
+  },
+  {
+    "id": "g014",
+    "query": "How does FastAPI perform input validation?",
+    "ideal_answer": "FastAPI uses Pydantic to parse and validate JSON, check required fields, validate types, apply constraints, compute fields, and generate validation errors when validation fails.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 115"
+  },
+  {
+    "id": "g015",
+    "query": "What is the purpose of Field in a Pydantic model?",
+    "ideal_answer": "Field is used to define constraints and metadata for fields, including whether a field is required, value limits, descriptions, and example values.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, pages 116-118"
+  },
+  {
+    "id": "g016",
+    "query": "What fields are included in the Patient model?",
+    "ideal_answer": "The Patient model includes id, name, city, age, gender, height, and weight. It also contains computed fields for BMI and verdict.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, pages 116-118"
+  },
+  {
+    "id": "g017",
+    "query": "How are BMI and verdict handled in the Patient model?",
+    "ideal_answer": "BMI is calculated from weight and height, and the verdict is determined from the BMI value.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, pages 118-119"
+  },
+  {
+    "id": "g018",
+    "query": "What does CRUD mean?",
+    "ideal_answer": "CRUD stands for Create, Read, Update, and Delete.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 138"
+  },
+  {
+    "id": "g019",
+    "query": "Why is exclude_unset=True used when updating a patient?",
+    "ideal_answer": "exclude_unset=True is used so that only the fields actually provided in the update request are used to modify the existing patient data.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 129"
+  },
+  {
+    "id": "g020",
+    "query": "What happens when a requested patient does not exist?",
+    "ideal_answer": "When the requested patient does not exist, the API raises an HTTPException with status code 404 and the detail 'Patient not found'.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 127"
+  },
+  {
+    "id": "g021",
+    "query": "What are the common HTTP status codes covered in the course?",
+    "ideal_answer": "The course covers 200 OK for successful operations, 201 Created for successful resource creation, 400 Bad Request for invalid input, 404 Not Found when a resource does not exist, 422 Unprocessable Entity for Pydantic validation failure, and 500 Internal Server Error for server-side errors.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 134"
+  },
+  {
+    "id": "g022",
+    "query": "What is one benefit of FastAPI automatic documentation?",
+    "ideal_answer": "FastAPI automatically generates interactive API documentation that lists endpoints, HTTP methods, URL paths, request and response details, and HTTP status codes.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, pages 55-56"
+  },
+  {
+    "id": "g023",
+    "query": "What endpoint can be used to access FastAPI interactive documentation?",
+    "ideal_answer": "The /docs endpoint can be used to access the interactive FastAPI documentation.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 55"
+  },
+  {
+    "id": "g024",
+    "query": "What is the goal of the insurance premium prediction project?",
+    "ideal_answer": "The goal is to predict the insurance premium category as Low, Medium, or High for a user based on demographic and lifestyle information.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 161"
+  },
+  {
+    "id": "g025",
+    "query": "What information is used as input for the insurance premium predictor?",
+    "ideal_answer": "The input features include age, weight, height, income_lpa, smoker, city, and occupation.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, pages 166-167"
+  },
+  {
+    "id": "g026",
+    "query": "What feature engineering is performed in the insurance prediction project?",
+    "ideal_answer": "The project performs feature engineering for BMI, age group, lifestyle risk, and city tier.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, pages 167-170"
+  },
+  {
+    "id": "g027",
+    "query": "Which machine learning model is used for insurance premium prediction?",
+    "ideal_answer": "The project uses a Random Forest classifier, and the trained model achieves 90% accuracy on the test set.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 240"
+  },
+  {
+    "id": "g028",
+    "query": "What is the data flow from Streamlit to the ML model in the insurance prediction project?",
+    "ideal_answer": "The user enters details in the Streamlit frontend. An HTTP POST request is sent to FastAPI, Pydantic validates the input, feature engineering is performed, the model is loaded, a prediction is generated, and the prediction is returned as a JSON response and displayed.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 164"
+  },
+  {
+    "id": "g029",
+    "query": "What is Docker?",
+    "ideal_answer": "Docker is a platform designed to help developers build, share, and run container applications. Docker enables an application and all its dependencies to be packaged into a standardized unit called a container.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 262"
+  },
+  {
+    "id": "g030",
+    "query": "What is the difference between a Docker image and a container?",
+    "ideal_answer": "A Docker image is a read-only template with instructions for creating a container, while a container is a runnable instance of an image.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 248"
+  },
+  {
+    "id": "g031",
+    "query": "What is Docker port mapping?",
+    "ideal_answer": "Docker port mapping maps an external host port to an internal container port.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 249"
+  },
+  {
+    "id": "g032",
+    "query": "What does -p 8000:8000 mean in a Docker command?",
+    "ideal_answer": "The command maps the host port 8000 to the container port 8000.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 249"
+  },
+  {
+    "id": "g033",
+    "query": "What is the Docker workflow for the FastAPI application?",
+    "ideal_answer": "The Docker workflow includes building an image from a Dockerfile, running a container from the image, and using Docker Hub as a registry to store and share images.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, pages 248-249"
+  },
+  {
+    "id": "g034",
+    "query": "What is an AWS EC2 Security Group?",
+    "ideal_answer": "A Security Group acts as a virtual firewall for an EC2 instance, controlling inbound and outbound traffic.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, pages 253-254"
+  },
+  {
+    "id": "g035",
+    "query": "What are some security and production best practices mentioned in the course?",
+    "ideal_answer": "The course recommends using HTTPS, restricting IP access when possible, using a secrets manager for API keys and passwords, keeping the operating system and packages updated, setting up CloudWatch monitoring, and using a Docker restart policy.",
+    "source": "FastAPI Complete Course CampusX TEAMWORK.pdf, page 259"
+  }
+]

@@ -1,0 +1,1245 @@
+[
+  {
+    "crop": "Apple",
+    "land_prep": "Start land preparation 30-45 days before planting. Deep plough 2-3 times with a disc/mould-board plough to break hardpan and improve root penetration and drainage, since apple roots are highly waterlogging-sensitive. Dig pits of 1m x 1m x 1m, spaced 5-6m apart for standard rootstock (closer, 2-3m, for dwarfing rootstocks like M9/MM106). Fill each pit with a mixture of topsoil, 20-25kg well-rotted FYM, and 500g single super phosphate; let pits settle for 2-3 weeks before planting.",
+    "sowing": "Plant 1-year-old grafted saplings during the dormant season, December to February in northern hilly regions. Choose rootstock matched to soil and desired tree vigor (seedling rootstock for vigorous trees, M9/M26 for dwarf/semi-dwarf). Ensure the graft union stays 15-20cm above soil level to prevent scion rooting. Water immediately after planting and stake young trees for support against wind.",
+    "irrigation": "Young trees (1-3 years): water every 7-10 days, roughly 15-20 litres per tree in dry weather. Bearing trees: irrigate at three critical stages - fruit set (April-May), fruit development (June-July), and 3-4 weeks before harvest for size improvement, roughly 40-50 litres per tree per irrigation, every 10-12 days. Drip irrigation is preferred for water efficiency. Avoid irrigation right before harvest to prevent fruit cracking and reduced storage quality.",
+    "fertilizer": "Apply 40-50kg FYM per mature tree in December-January. Nitrogen: apply in two split doses - 50% before flowering (March) and 50% after fruit set (June), totaling roughly 500-600g actual N per mature bearing tree annually (less for young trees, scaled by age). Phosphorus (250g P2O5) and Potash (500g K2O) applied once in winter along with FYM. Reduce doses for young non-bearing trees to roughly one-third of mature tree rates.",
+    "nutrient_deficiency": "Nitrogen deficiency: pale yellow-green leaves, reduced shoot length, early leaf fall - correct with adjusted N fertilizer timing. Zinc deficiency: small, narrow, rosetted leaves clustered at shoot tips (little leaf disease) - correct with 0.3-0.5% zinc sulfate foliar spray during active growth, 2-3 sprays 15 days apart. Boron deficiency: corky brown tissue inside fruit, cracked and misshapen fruit, dieback of shoot tips - correct with 0.1-0.2% borax foliar spray at pink bud stage.",
+    "pest": "Woolly Apple Aphid: white cottony masses on bark and roots, causes galls and weakens tree - control with systemic insecticide (imidacloprid) drench or spray, and natural predator (Aphelinus mali) conservation. San Jose Scale: tiny grey scale insects on bark reducing tree vigor - dormant oil spray in winter is highly effective. Codling Moth: larvae bore into fruit core causing 'wormy apples' - use pheromone traps for monitoring, apply insecticide (chlorantraniliprole) at egg-hatch timing, typically 2-3 sprays at 10-14 day intervals during May-July.",
+    "weed": "Maintain a 1-1.5m weed-free circular basin around each tree trunk, especially for young trees where weed competition is most damaging. Use organic mulch (straw, wood chips, 7-10cm thick) to suppress weeds and conserve moisture. Shallow hoeing 2-3 times per year (spring, mid-summer, post-harvest) is sufficient; avoid deep tillage within 1m of trunk as it damages shallow feeder roots. Pre-emergence herbicide (glyphosate as directed spray avoiding tree contact) can be used in inter-row spaces of mature orchards.",
+    "spray": "Dormant spray (petroleum/horticultural oil, 2-3% concentration) just before bud break controls overwintering scale and mite eggs. Green tip to pink bud stage: first scab fungicide spray. Full bloom to petal fall: continue fungicide cover at 10-14 day intervals if wet weather persists, plus insecticide for codling moth at egg hatch. Post-harvest: one final fungicide/copper spray to reduce next season's inoculum. Total spray schedule typically 6-10 applications per season depending on regional disease pressure.",
+    "harvesting": "Maturity indices: background skin color change from green to yellow-green, full variety-specific blush color, firmness test (7-8 kg/cm² for most varieties), and starch-iodine test (starch converting to sugar). Typically 130-160 days after full bloom depending on variety (early varieties ~130 days, late varieties ~160+ days). Hand-pick with a slight upward twist to detach without pulling the stem out, place gently in padded containers to avoid bruising. Move to cold storage (0-2°C, 90-95% humidity) within 24 hours of harvest for extended shelf life.",
+    "diseases": [
+      {
+        "class": "Apple___Apple_scab",
+        "disease": "Apple Scab",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Venturia inaequalis.",
+        "symptoms": "Olive-green to black, velvety spots on leaves that later turn dark and scab-like; similar dark scabby lesions form on fruit surface, causing cracking and deformity.",
+        "favorable_conditions": "Cool temperatures (10-24°C) combined with extended leaf wetness (6+ hours) from rain or dew.",
+        "spread": "Spores are wind and rain-splash dispersed from infected leaf litter to new leaves and fruit each spring; secondary spread continues through the season via spores produced on active lesions.",
+        "survival": "Overwinters in fallen infected leaves on the orchard floor, releasing primary spores the following spring.",
+        "prevention": "Rake and destroy fallen leaves every autumn; plant scab-resistant varieties; avoid dense planting that keeps foliage wet longer.",
+        "cultural_control": [
+          "Remove and destroy fallen leaves in autumn to eliminate the main overwintering source.",
+          "Prune for open canopy to speed leaf drying after rain.",
+          "Avoid overhead irrigation late in the day."
+        ],
+        "biological_control": [
+          "No widely commercial biological agent; orchard sanitation is the main non-chemical lever."
+        ],
+        "chemical_control": {
+          "fungicide": "Mancozeb or Captan",
+          "active_ingredient": "Mancozeb 75% WP / Captan 50% WP",
+          "application": "0.2-0.25% spray solution, applied as full cover spray."
+        },
+        "treatment": "Preventive fungicide program from green tip through bloom is far more effective than trying to cure established lesions.",
+        "spray": {
+          "when_to_spray": "Starting at green tip (bud break) stage, before symptoms appear.",
+          "frequency": "Every 10-14 days through bloom; shorten to 7 days if wet weather is frequent.",
+          "timing": "Apply before forecast rain events for best protection.",
+          "precautions": "Avoid spraying during open bloom to protect pollinators; rotate fungicide classes to reduce resistance risk."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Apple___Black_rot",
+        "disease": "Black Rot",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Botryosphaeria obtusa.",
+        "symptoms": "Fruit develops brown-to-black concentric ring rot ('frog-eye' pattern), leaves show purple-bordered brown spots, and branches develop sunken reddish-brown cankers.",
+        "favorable_conditions": "Warm, humid weather; spreads from dead or weakened wood and mummified fruit left on the tree.",
+        "spread": "Spores from cankers and mummified fruit spread by rain splash and wind to wounds, dead wood, and weakened tissue.",
+        "survival": "Survives in cankers, dead wood, and mummified fruit left on the tree through winter.",
+        "prevention": "Prune out and destroy dead wood, cankers, and mummified fruit; maintain tree vigor through balanced fertilization.",
+        "cultural_control": [
+          "Prune out and burn/remove dead wood and cankers during dormant season.",
+          "Remove mummified fruit from the tree and ground.",
+          "Protect the tree from unnecessary wounding (hail netting, careful equipment use)."
+        ],
+        "biological_control": [
+          "No strong commercial biological option; sanitation remains the primary non-chemical tool."
+        ],
+        "chemical_control": {
+          "fungicide": "Captan or Thiophanate-methyl",
+          "active_ingredient": "Captan 50% WP / Thiophanate-methyl 70% WP",
+          "application": "0.2% spray solution, applied to cover fruit and foliage, especially after wounding events."
+        },
+        "treatment": "Sanitation (removing infection sources) plus a protective fungicide program during the growing season, particularly after hail or pruning wounds.",
+        "spray": {
+          "when_to_spray": "At petal fall and after any wounding event (hail, pruning).",
+          "frequency": "Every 14 days during the growing season if disease pressure is present.",
+          "timing": "Immediately after wounding events for best protection.",
+          "precautions": "Combine with sanitation - fungicide alone without removing cankers gives poor control."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Apple___Cedar_apple_rust",
+        "disease": "Cedar Apple Rust",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Gymnosporangium juniperi-virginianae, which requires both an apple/crabapple host and a juniper/cedar host to complete its life cycle.",
+        "symptoms": "Bright orange-yellow spots with small black dots on the upper leaf surface; underside may develop orange, tube-like structures (aecia).",
+        "favorable_conditions": "Wet spring weather when fungal spores travel from nearby juniper/cedar trees to apple trees.",
+        "spread": "Wind carries spores from galls on juniper/cedar trees to apple leaves in spring; a second spore stage later travels back from apple to juniper.",
+        "survival": "Survives as galls on juniper/cedar hosts, which release spores each spring - without a nearby juniper host the disease cycle cannot complete.",
+        "prevention": "Remove juniper/cedar trees within 1-2km of the orchard where feasible; plant rust-resistant apple varieties.",
+        "cultural_control": [
+          "Remove nearby juniper/cedar hosts if practical.",
+          "Choose rust-resistant varieties when establishing a new orchard."
+        ],
+        "biological_control": [
+          "No commercial biological control available."
+        ],
+        "chemical_control": {
+          "fungicide": "Myclobutanil or Mancozeb",
+          "active_ingredient": "Myclobutanil 10% WP",
+          "application": "0.1-0.2% spray solution from pink bud through petal fall."
+        },
+        "treatment": "Fungicide protection timed to the pink-bud-through-petal-fall window, combined with removing nearby juniper hosts where feasible.",
+        "spray": {
+          "when_to_spray": "From pink bud stage through petal fall.",
+          "frequency": "2-3 sprays at 10-14 day intervals during this window.",
+          "timing": "Before and during wet spring weather when spore release peaks.",
+          "precautions": "Timing is critical - sprays after this window give little benefit since infection has already occurred."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  },
+  {
+    "crop": "Blueberry",
+    "land_prep": "Requires strongly acidic soil, pH 4.5-5.5 - test soil 2-3 months ahead and amend with elemental sulfur if pH is too high (roughly 500g sulfur per 10 sq.m to lower pH by 1 point, varies by soil type). Incorporate generous organic matter - peat moss, pine bark fines, or well-rotted pine needle compost - into planting rows or raised beds, since blueberry has very fine, shallow, fibrous roots needing loose, well-aerated, moisture-retentive soil. Raised beds (20-30cm high) strongly recommended in heavy clay soils for drainage.",
+    "sowing": "Plant 2-3 year old container-grown or bare-root nursery bushes in early spring (before bud break) or fall. Space 1.2-1.5m within rows, 3m between rows for mechanical access. Plant at the same depth as in the nursery container; do not bury the crown. Apply 7-10cm of acidic mulch (pine bark, sawdust) immediately after planting to retain moisture and maintain soil acidity.",
+    "irrigation": "Shallow root system (mostly in top 30cm of soil) needs frequent, consistent moisture - drip irrigation 2-3 times per week, roughly 3-5cm of water per week total during the growing season. Critical stages: fruit swell and ripening (increase frequency in hot weather to prevent fruit shriveling), and the 6-8 weeks after harvest when next year's flower buds form. Never allow the root zone to dry out completely; equally avoid standing water, which causes root rot.",
+    "fertilizer": "Use only acid-forming, ammonium-based fertilizers (ammonium sulfate, cottonseed meal) - avoid nitrate-form Nitrogen and any high-calcium amendments (like standard lime), which raise pH and harm the plant. Apply in split doses: first application at early spring bud swell (roughly 30g actual N per mature bush), second smaller dose 6-8 weeks later. Avoid fertilizing after mid-summer to allow proper winter hardening. Annual mature-bush rate: roughly 40-60g N, 20g P2O5, 40g K2O, adjusted by soil/leaf test.",
+    "nutrient_deficiency": "Iron deficiency (very common when soil pH is too high): interveinal chlorosis on youngest leaves with veins staying green - correct primarily by lowering soil pH with sulfur (long-term fix) plus chelated iron (Fe-EDDHA) foliar spray for quick relief. Magnesium deficiency: reddish-purple discoloration starting at leaf margins on older leaves - correct with Epsom salt (magnesium sulfate) foliar spray, 1-2% solution. Nitrogen deficiency: overall pale yellow-green foliage and weak cane growth.",
+    "pest": "Blueberry Maggot: fly larvae infest ripening fruit, a major quarantine pest - monitor with yellow sticky traps baited with ammonium acetate, apply insecticide (spinosad, approved for organic use) when adults are trapped, typically 7-10 day intervals during fruit ripening. Japanese Beetle: skeletonizes leaves, adults active mid-summer - hand-pick in small plantings or use targeted insecticide; avoid broad-spectrum sprays during bloom to protect pollinators. Bird netting is essential as birds can take 50%+ of a crop if unprotected.",
+    "weed": "Because blueberry roots are extremely shallow and easily damaged, cultivation/hoeing near plants should be avoided. Maintain 7-10cm of organic mulch (pine bark, wood chips) extending at least 30-60cm from the crown to smother weeds and preserve soil acidity and moisture. Hand-pull any weeds that emerge through mulch, especially close to the base of young bushes where competition is most damaging.",
+    "spray": "Bud break: dormant fungicide/copper spray for disease sanitation. Pre-bloom through bloom: fungicide (fenbuconazole/propiconazole) at 7-10 day intervals if wet weather persists, for mummy berry and botrytis control (avoid insecticides during open bloom to protect pollinating bees). Fruit development: insecticide for maggot control at 7-10 day intervals based on trap counts. Post-harvest: optional fungicide application to protect next season's buds.",
+    "harvesting": "Harvest when berries are fully deep blue with a light silvery-white bloom (wax coating) across the whole berry, not just blushed - berries do NOT continue ripening after picking, so timing is critical, typically 60-75 days after full bloom. Hand-harvest every 5-7 days over a 4-6 week picking season as berries ripen in succession. Pick in cool morning hours, handle gently to avoid bruising, and refrigerate promptly (0-1°C) to extend shelf life.",
+    "diseases": [
+      {
+        "class": "Blueberry___Mummy_berry",
+        "disease": "Mummy Berry",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Monilinia vaccinii-corymbosi.",
+        "symptoms": "Blighted new shoots in spring (primary infection), followed by fruit that shrivels into hard grey 'mummies' instead of ripening (secondary infection).",
+        "favorable_conditions": "Cool, wet spring weather during bloom.",
+        "spread": "Primary spores from mummified berries on the ground infect new shoots in spring; secondary spores from those infected shoots then infect open flowers.",
+        "survival": "Overwinters as hardened 'mummy' berries on the ground beneath bushes.",
+        "prevention": "Rake and destroy fallen mummified berries in fall/winter to break the disease cycle.",
+        "cultural_control": [
+          "Rake and destroy mummified berries in fall/winter.",
+          "Shallow cultivation of soil under bushes in early spring can bury mummies and prevent spore release."
+        ],
+        "biological_control": [
+          "No significant commercial biological option; sanitation is the primary non-chemical tool."
+        ],
+        "chemical_control": {
+          "fungicide": "Fenbuconazole or Propiconazole",
+          "active_ingredient": "Fenbuconazole 3.6% SC / Propiconazole 25% EC",
+          "application": "As per label, from bud break through bloom."
+        },
+        "treatment": "Fungicide from bud break through bloom, combined with fall/winter sanitation of fallen mummies - sanitation alone often gives strong control.",
+        "spray": {
+          "when_to_spray": "From bud break through bloom.",
+          "frequency": "2-3 sprays at 7-10 day intervals through this window.",
+          "timing": "Before and during bloom, when flowers are most susceptible.",
+          "precautions": "Time sprays carefully around bloom to avoid harming pollinators - use products and timing that minimize bee exposure."
+        },
+        "in_trained_model": false,
+        "model_note": "Not among the 38 classes in the PlantVillage image-detection dataset - the trained disease-detection model cannot identify this from a photo. Provided here for chatbot/Q&A use only."
+      },
+      {
+        "class": "Blueberry___Botrytis_blight",
+        "disease": "Botrytis Blight (Grey Mold)",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Botrytis cinerea.",
+        "symptoms": "Affects flowers in cool, wet spring weather; can spread to cause fuzzy grey fungal growth on fruit.",
+        "favorable_conditions": "Cool, wet, humid weather during bloom.",
+        "spread": "Airborne spores spread from infected flowers/debris to healthy blossoms and fruit during wet conditions.",
+        "survival": "Survives in plant debris and can persist on dead flower parts.",
+        "prevention": "Improve air circulation via pruning; avoid overhead irrigation during bloom.",
+        "cultural_control": [
+          "Prune for good air circulation within the canopy.",
+          "Avoid overhead irrigation, especially during bloom."
+        ],
+        "biological_control": [
+          "Bacillus subtilis or Trichoderma-based biofungicides can offer partial suppression."
+        ],
+        "chemical_control": {
+          "fungicide": "Iprodione or Captan",
+          "active_ingredient": "Iprodione 50% WP / Captan 50% WP",
+          "application": "As per label, applied during bloom if wet conditions persist."
+        },
+        "treatment": "Fungicide during bloom if wet weather persists, combined with good airflow through pruning.",
+        "spray": {
+          "when_to_spray": "During bloom if wet, cool conditions are forecast.",
+          "frequency": "1-2 sprays through the bloom period as needed.",
+          "timing": "Before extended wet spells during flowering.",
+          "precautions": "Avoid spraying broad-spectrum products during open bloom to protect pollinators."
+        },
+        "in_trained_model": false,
+        "model_note": "Not among the 38 classes in the PlantVillage image-detection dataset. Provided here for chatbot/Q&A use only."
+      }
+    ]
+  },
+  {
+    "crop": "Cherry",
+    "land_prep": "Plough and level the site 1-2 months before planting on a well-drained location, since cherry is highly sensitive to waterlogging (root asphyxiation within days of standing water). Dig pits 60x60x60cm, spaced 5-6m apart (6-7m for vigorous rootstocks like Mazzard, closer for dwarfing Gisela rootstocks). Fill with topsoil mixed with 15-20kg FYM and 300-400g single super phosphate per pit.",
+    "sowing": "Plant grafted saplings during the dormant winter season, ensuring the variety's chilling hour requirement (typically 700-1200+ hours below 7°C) matches the local climate - inadequate chilling causes erratic flowering. Keep the graft union above soil level. Stake young trees against wind, and water thoroughly at planting.",
+    "irrigation": "Irrigate every 10-15 days during the growing season, roughly 30-40 litres per mature tree per irrigation. Critical stages: fruit set (increase to every 7-10 days) and fruit swelling/ripening. Reduce irrigation frequency in the 1-2 weeks immediately before harvest to prevent fruit cracking, a major quality problem in cherry caused by rapid water uptake into ripening fruit.",
+    "fertilizer": "Apply 20-25kg FYM per mature tree in winter. Nitrogen split into two doses - pre-bloom (February-March) and post-harvest (June-July) - totaling roughly 400-500g actual N per mature tree annually. Phosphorus (200g P2O5) and Potash (400g K2O) applied once in the dormant season along with FYM. Scale down proportionally for young, non-bearing trees.",
+    "nutrient_deficiency": "Nitrogen deficiency: pale, undersized leaves, weak shoot extension growth. Potassium deficiency: marginal scorching/browning on older leaves, reduced fruit size and quality - correct with soil-applied potash or 1% potassium sulfate foliar spray. Zinc deficiency: small, narrow, rosetted leaves at shoot tips - correct with 0.3-0.5% zinc sulfate spray, 2 applications 15 days apart before bloom.",
+    "pest": "Cherry Fruit Fly: larvae develop inside fruit causing internal maggots, a serious quality issue - monitor with yellow sticky traps, apply insecticide (spinosad) timed to adult emergence and egg-laying, typically 2-3 sprays at 7-10 day intervals starting when fruit begins to color. Aphids: curl new leaves and excrete honeydew leading to sooty mold - control with systemic insecticide or insecticidal soap on new growth in spring.",
+    "weed": "Keep a clean, mulched basin (1-1.5m radius) around the trunk, particularly important for young trees. Use organic mulch to suppress weeds and retain soil moisture. Shallow cultivation only (avoid disturbing shallow surface roots); 2-3 hoeings per season in the basin area is generally sufficient.",
+    "spray": "Dormant oil spray before bud break for overwintering pests. Petal fall: first fungicide spray for powdery mildew and brown rot blossom blight. Continue fungicide cover at 10-14 day intervals through fruit development in humid regions. Pre-harvest: insecticide spray for cherry fruit fly timed to fruit coloring, plus a final fungicide spray 2-3 weeks before harvest for brown rot on ripening fruit.",
+    "harvesting": "Harvest when fruit develops full variety-specific dark color and slightly softens (cherries do not ripen further after picking), typically 60-90 days after full bloom depending on variety. Hand-pick with the stem attached (improves shelf life and reduces stem-end rot) in cool morning hours. Handle gently as cherries bruise easily; cool to near 0°C promptly after harvest.",
+    "diseases": [
+      {
+        "class": "Cherry_(including_sour)___Powdery_mildew",
+        "disease": "Powdery Mildew",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Podosphaera clandestina.",
+        "symptoms": "White, powdery fungal coating on young leaves, shoots, and sometimes fruit; affected leaves may curl, distort, or show stunted growth.",
+        "favorable_conditions": "Warm days with cool nights and moderate humidity; does not require free water on leaves to spread.",
+        "spread": "Airborne spores spread from infected tissue to new growth, favored by humid but not necessarily wet conditions.",
+        "survival": "Overwinters in dormant buds and on infected shoot tissue.",
+        "prevention": "Prune for open canopy and good air circulation; avoid excess nitrogen which promotes susceptible new growth.",
+        "cultural_control": [
+          "Prune to improve air circulation within the canopy.",
+          "Avoid excess nitrogen fertilization.",
+          "Remove and destroy heavily infected shoot tips."
+        ],
+        "biological_control": [
+          "Bacillus subtilis-based biofungicides can offer partial suppression as part of an IPM program."
+        ],
+        "chemical_control": {
+          "fungicide": "Sulfur or Myclobutanil",
+          "active_ingredient": "Wettable sulfur 80% WP / Myclobutanil 10% WP",
+          "application": "0.2-0.3% spray solution at 10-14 day intervals."
+        },
+        "treatment": "Sulfur-based or systemic fungicide program starting at petal fall, combined with canopy pruning for airflow.",
+        "spray": {
+          "when_to_spray": "Starting at petal fall.",
+          "frequency": "Every 10-14 days if conditions remain favorable.",
+          "timing": "Early morning or evening to avoid sulfur leaf burn in hot weather.",
+          "precautions": "Avoid sulfur application above 30°C, as it can scorch leaves; do not mix sulfur with oil sprays within 2-3 weeks."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  },
+  {
+    "crop": "Corn (Maize)",
+    "land_prep": "Plough field 2-3 times, 15-20 days before sowing, to achieve a fine, weed-free tilth suitable for good seed-soil contact and root penetration. Apply 8-10 tonnes/ha of well-decomposed FYM or compost during the final ploughing and level the field for uniform irrigation and drainage, since maize is moderately sensitive to both drought and waterlogging.",
+    "sowing": "Sow seeds 4-5cm deep in rows 60-75cm apart with plant-to-plant spacing of 20-25cm (roughly 65,000-75,000 plants/ha). Kharif sowing timed with monsoon onset (June-July); Rabi sowing in October-November in warmer regions. Seed rate: roughly 20-25kg/ha. Seed treatment with a fungicide (thiram/carbendazim) protects against soil-borne rot at germination.",
+    "irrigation": "Three critical irrigation stages: knee-high vegetative stage (30-35 days after sowing), tasseling/silking (55-65 days, MOST critical - water stress here can cause 20-50% yield loss due to poor pollination), and grain filling/dough stage (75-90 days). Irrigate every 7-10 days in the absence of rainfall, roughly 5-6cm depth of water per irrigation. Avoid waterlogging, which causes root suffocation within 48 hours.",
+    "fertilizer": "Recommended dose roughly NPK 120:60:40 kg/ha (varies by soil test and yield target). Apply full Phosphorus and Potash plus one-third of Nitrogen (40kg N/ha) as basal dose at sowing. Remaining Nitrogen split into two top dressings: half (40kg N/ha) at knee-high stage (25-30 DAS) and remaining (40kg N/ha) at tasseling stage (50-55 DAS), applied as urea and immediately irrigated in.",
+    "nutrient_deficiency": "Nitrogen deficiency: distinctive V-shaped yellowing starting at the tip and moving down the midrib of older (lower) leaves first, since N is mobile within the plant - correct with immediate urea top dressing. Zinc deficiency (very common in maize on alkaline/sandy soils): interveinal white-to-yellow striping on young leaves, stunted growth ('white bud') - correct with 25kg/ha zinc sulfate soil application at sowing, or 0.5% foliar spray if symptoms appear later.",
+    "pest": "Fall Armyworm (major invasive pest): larvae feed inside the whorl causing ragged, window-pane holes in leaves and frass (droppings) visible in the whorl - scout twice weekly from emergence, apply insecticide (emamectin benzoate or chlorantraniliprole) directed into the whorl when 5-10% plants show damage, before larvae are large (more resistant to control when older). Stem Borer: causes 'dead heart' (wilted central shoot) in young plants - remove and destroy affected plants, apply granular insecticide in the whorl.",
+    "weed": "The first 30-40 days after sowing are the critical weed-free period, as maize is highly weed-sensitive early on. First hand-weeding/hoeing at 20-25 DAS, second at 40-45 DAS. Alternatively, apply a pre-emergence herbicide (atrazine, 1-1.5kg/ha) within 2-3 days of sowing, followed by one hand-weeding at 30-35 DAS if needed.",
+    "spray": "Insecticide spray for fall armyworm at first whorl damage (5-10% plant infestation threshold), repeated after 10-14 days if pest pressure continues. Fungicide spray (mancozeb) for turcicum leaf blight at first lesion appearance in humid weather, repeated once after 10-15 days if disease progresses. Total sprays typically 2-4 per season depending on pest/disease pressure.",
+    "harvesting": "Harvest at physiological maturity, indicated by husks turning dry and papery brown and formation of a black layer at the kernel base (typically 90-120 days after sowing depending on variety/maturity group). Grain moisture at harvest is usually 20-25%; dry cobs in sun or mechanical dryer to 12-14% moisture before shelling and storage to prevent fungal spoilage.",
+    "diseases": [
+      {
+        "class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "disease": "Gray Leaf Spot",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Cercospora zeae-maydis.",
+        "symptoms": "Small, rectangular, tan-to-gray lesions running parallel to leaf veins, which expand and merge in severe cases.",
+        "favorable_conditions": "Warm (25-30°C), humid weather with extended periods of leaf wetness; more severe in continuous corn cropping.",
+        "spread": "Spores splash and blow from infected residue on the soil surface onto lower leaves, then move upward through the canopy.",
+        "survival": "Survives in infected crop residue left on the field between seasons.",
+        "prevention": "Crop rotation away from corn for 1-2 years, residue management (tillage to bury infected residue), resistant hybrids.",
+        "cultural_control": [
+          "Rotate out of corn for 1-2 seasons.",
+          "Till to bury infected residue after harvest.",
+          "Avoid continuous no-till corn in high-pressure fields without a resistant hybrid."
+        ],
+        "biological_control": [
+          "Limited commercial biological options; residue and rotation management remain primary."
+        ],
+        "chemical_control": {
+          "fungicide": "Strobilurin or Triazole class",
+          "active_ingredient": "Azoxystrobin / Propiconazole",
+          "application": "As per label rate, applied as foliar spray at first symptom appearance on susceptible hybrids."
+        },
+        "treatment": "Fungicide only justified on susceptible hybrids under high disease pressure; resistant hybrids plus rotation usually make spraying unnecessary.",
+        "spray": {
+          "when_to_spray": "At first lesion appearance on susceptible hybrids.",
+          "frequency": "Single application usually sufficient; repeat once after 14 days if pressure is severe.",
+          "timing": "Before lesions spread significantly up the canopy.",
+          "precautions": "Spraying resistant hybrids is rarely cost-effective - check hybrid rating before deciding to spray."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Corn_(maize)___Common_rust_",
+        "disease": "Common Rust",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Puccinia sorghi.",
+        "symptoms": "Small, oval to elongated, reddish-brown pustules scattered on both leaf surfaces, which rupture and release powdery rust-colored spores.",
+        "favorable_conditions": "Cool (16-23°C) temperatures with high humidity or heavy dew.",
+        "spread": "Wind-blown spores travel long distances between fields.",
+        "survival": "Does not overwinter well in most regions; reintroduced annually via long-distance wind-blown spores from warmer regions.",
+        "prevention": "Plant rust-resistant hybrids, which provide adequate control in most modern seed lines.",
+        "cultural_control": [
+          "Select rust-resistant hybrids at planting time - the single most effective control."
+        ],
+        "biological_control": [
+          "No significant commercial biological control used for this disease."
+        ],
+        "chemical_control": {
+          "fungicide": "Triazole or Strobilurin",
+          "active_ingredient": "Propiconazole / Azoxystrobin",
+          "application": "As per label, foliar spray if rust appears early on susceptible hybrids before tasseling."
+        },
+        "treatment": "Rarely needs chemical treatment given modern hybrid resistance; reserve fungicide for early, heavy infection on susceptible material before tasseling.",
+        "spray": {
+          "when_to_spray": "Only if rust appears early (before tasseling) on a known susceptible hybrid.",
+          "frequency": "Single application typically sufficient.",
+          "timing": "Before tasseling if treatment is warranted.",
+          "precautions": "Confirm hybrid susceptibility before spending on fungicide - most modern hybrids don't need it."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Corn_(maize)___Northern_Leaf_Blight",
+        "disease": "Northern Leaf Blight (Turcicum Leaf Blight)",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Exserohilum turcicum.",
+        "symptoms": "Long (2.5-15cm), elliptical, grey-tan, cigar-shaped lesions on leaves, starting on lower leaves and progressing upward.",
+        "favorable_conditions": "Warm, humid weather (18-27°C) with extended dew periods or rainfall.",
+        "spread": "Spores splash and blow from infected residue and lower leaves upward through the canopy as the season progresses.",
+        "survival": "Survives in infected crop residue between seasons.",
+        "prevention": "Resistant hybrids, crop rotation, and residue management to reduce carryover inoculum.",
+        "cultural_control": [
+          "Rotate away from corn where blight pressure is high.",
+          "Till to incorporate infected residue.",
+          "Select resistant/tolerant hybrids for high-risk fields."
+        ],
+        "biological_control": [
+          "No major commercial biological option; cultural practices dominate management."
+        ],
+        "chemical_control": {
+          "fungicide": "Mancozeb",
+          "active_ingredient": "Mancozeb 75% WP, 0.25% solution",
+          "application": "Foliar spray at first lesion appearance."
+        },
+        "treatment": "Fungicide at first lesion appearance, repeated once if disease continues spreading, combined with resistant hybrid selection for future seasons.",
+        "spray": {
+          "when_to_spray": "At first lesion appearance.",
+          "frequency": "Repeat after 10-15 days if disease continues to spread.",
+          "timing": "Before lesions cover a significant portion of the ear leaf and above (most yield-critical leaves).",
+          "precautions": "Protecting the ear leaf and leaves above it matters most for yield - prioritize coverage there."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  },
+  {
+    "crop": "Grape",
+    "land_prep": "Deep plough and dig trenches (1m wide, 1m deep) along planned rows, 1-2 months before planting, filled with a mix of topsoil, well-rotted FYM (20-25kg per running metre), and coarse sand for drainage improvement in heavier soils. Install the trellis/pandal (overhead bower or vertical T-trellis) support system before or immediately at planting, since grape is a climbing vine needing support from year one.",
+    "sowing": "Plant well-rooted, disease-free cuttings during the dormant season (winter to early spring). Spacing: 2-3m within rows, 3m between rows for bower/pandal systems (closer for high-density vertical systems). Train the young shoot to the main stake/wire immediately after planting for straight trunk development.",
+    "irrigation": "Regular irrigation every 7-10 days during vegetative growth and shoot development (post-pruning to flowering). Sharply reduce irrigation frequency after fruit set (deficit irrigation strategy) to improve sugar concentration and berry quality - this is a deliberate practice, not neglect. Stop irrigation entirely 10-15 days before harvest, as excess water near harvest causes berry cracking and dilutes sugar content.",
+    "fertilizer": "Apply FYM (20-25kg/vine) immediately after annual pruning. Nitrogen split across three stages: post-pruning/bud break, flowering, and fruit set, totaling roughly 200-300g actual N per mature vine annually. Phosphorus applied mostly pre-bloom for root and flower development. Potash is especially critical for grape - apply a larger relative share (300-400g K2O per vine) pre-bloom through fruit development, as it directly drives sugar accumulation and berry quality.",
+    "nutrient_deficiency": "Magnesium deficiency: interveinal reddening (red varieties) or yellowing (white varieties) starting on older basal leaves, moving upward - correct with 1-2% magnesium sulfate (Epsom salt) foliar spray, 2 applications 15 days apart. Potassium deficiency: marginal leaf scorch, poor berry coloring and low sugar - correct with potassium sulfate soil application or foliar 1% spray during fruit development. Boron deficiency: poor fruit set with small seedless 'shot berries' - correct with 0.1-0.2% borax spray at pre-bloom.",
+    "pest": "Thrips: cause silvery scarring on young leaves and berries, reducing fruit market quality - monitor with blue sticky traps, apply insecticide (spinosad, approved for many markets) at early bloom when thrips numbers rise. Mealybugs: white waxy insects on shoots, leaf axils, and berry clusters, also excrete honeydew leading to sooty mold and can transmit grapevine viruses - control with systemic insecticide (imidacloprid) drench at root zone plus mechanical removal of infested clusters.",
+    "weed": "Keep a clean strip along the vine row through shallow cultivation or mulching, particularly important in the first 2-3 years while the vine root system establishes. Weeds compete strongly for moisture and nutrients and can also harbor pests/diseases. Inter-row spaces can be maintained with cover crops or periodic mowing in mature vineyards.",
+    "spray": "Post-pruning: dormant copper spray for disease sanitation. Bud break through fruit set: fungicide cover (copper/systemic) at 10-14 day intervals for downy mildew, intensified to 7-day intervals during humid/rainy spells. Concurrent sulfur spray for powdery mildew in warm dry weather. Insecticide spray for thrips at early bloom, and for mealybugs at first sign of infestation.",
+    "harvesting": "Harvest based on Total Soluble Solids/Brix reading (typically 16-22° Brix depending on variety and market - table grapes vs. wine grapes have different targets) combined with full variety-specific skin color development, typically 90-120 days after pruning. Hand-harvest with clean, sharp shears in cool early morning hours to preserve quality and reduce field heat; avoid harvesting in wet conditions, which promotes post-harvest rot.",
+    "diseases": [
+      {
+        "class": "Grape___Black_rot",
+        "disease": "Black Rot",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Guignardia bidwellii.",
+        "symptoms": "Small reddish-brown circular leaf spots with tiny black fungal fruiting bodies; berries develop light brown spots that rapidly enlarge, shriveling into a hard black 'mummy'.",
+        "favorable_conditions": "Warm (24-27°C), wet weather during spring and early summer.",
+        "spread": "Spores splash from mummified berries and infected canes onto new leaves and developing fruit during rain events.",
+        "survival": "Overwinters in mummified berries and infected canes left on or near the vine.",
+        "prevention": "Remove and destroy mummified berries and infected canes during dormant pruning - the primary inoculum source.",
+        "cultural_control": [
+          "Remove and destroy mummified berries and infected canes every dormant season.",
+          "Improve canopy airflow through proper training/pruning."
+        ],
+        "biological_control": [
+          "No significant commercial biological option; sanitation is the key non-chemical lever."
+        ],
+        "chemical_control": {
+          "fungicide": "Mancozeb or Myclobutanil",
+          "active_ingredient": "Mancozeb 75% WP / Myclobutanil 10% WP",
+          "application": "0.2-0.25% spray solution starting at bud break."
+        },
+        "treatment": "Sanitation (removing mummies and infected wood) is essential and must be paired with a fungicide program from bud break through fruit set, the period of highest susceptibility.",
+        "spray": {
+          "when_to_spray": "Starting at bud break.",
+          "frequency": "Every 10-14 days through fruit set.",
+          "timing": "Before forecast rain during the high-susceptibility window (bud break to fruit set).",
+          "precautions": "Coverage of developing clusters is critical - berries become resistant to new infection a few weeks after fruit set."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Grape___Esca_(Black_Measles)",
+        "disease": "Esca (Black Measles)",
+        "type": "Fungal (trunk disease complex)",
+        "cause": "Caused by a complex of wood-rotting fungi (including Phaeomoniella chlamydospora and Phaeoacremonium species) that infect through pruning wounds.",
+        "symptoms": "Leaves show 'tiger-stripe' interveinal yellowing/reddening; berries develop small dark spots resembling measles; severe cases show sudden shoot wilting ('apoplexy').",
+        "favorable_conditions": "Chronic condition developing over multiple years, worsened by large pruning wounds and vine stress.",
+        "spread": "Fungal spores enter through fresh pruning wounds, especially large cuts, and colonize the wood over successive seasons.",
+        "survival": "Persists within the vine's woody trunk and arms for years once established; cannot be eliminated from infected wood.",
+        "prevention": "Use clean, disinfected pruning tools, prune during dry weather, and seal large pruning wounds with a protectant.",
+        "cultural_control": [
+          "Disinfect pruning tools between vines.",
+          "Prune during dry weather to reduce infection risk.",
+          "Seal large pruning wounds with a wound-sealant paste.",
+          "Remove and destroy severely affected vines/arms to slow spread."
+        ],
+        "biological_control": [
+          "Trichoderma-based wound-protectant products are used in some regions as a preventive biological treatment on fresh cuts."
+        ],
+        "chemical_control": {
+          "fungicide": "No effective curative fungicide exists for established wood infection",
+          "active_ingredient": "N/A - management is preventive, not curative",
+          "application": "Wound-protectant paste applied immediately after pruning cuts."
+        },
+        "treatment": "No cure exists once wood is colonized; management is entirely preventive through sanitation and wound protection.",
+        "spray": {
+          "when_to_spray": "N/A - this is a wound-protection practice, not a foliar spray schedule.",
+          "frequency": "Apply wound protectant to every large pruning cut, each pruning session.",
+          "timing": "Immediately after making the cut, same day.",
+          "precautions": "Delay in sealing wounds significantly increases infection risk - treat cuts the same day they are made."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+        "disease": "Leaf Blight (Isariopsis Leaf Spot)",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Pseudocercospora vitis (formerly Isariopsis).",
+        "symptoms": "Irregular, dark brown to black angular spots on leaves, often surrounded by a yellow halo; severe infection causes premature leaf drop.",
+        "favorable_conditions": "Warm, humid weather with extended leaf wetness, common in late summer.",
+        "spread": "Spores splash from fallen infected leaves onto new foliage during humid periods.",
+        "survival": "Survives in fallen infected leaves left in the vineyard.",
+        "prevention": "Remove fallen infected leaves at season end; improve canopy air circulation through proper pruning.",
+        "cultural_control": [
+          "Remove and destroy fallen infected leaves after harvest.",
+          "Improve canopy airflow through pruning and leaf thinning."
+        ],
+        "biological_control": [
+          "No significant commercial biological option available."
+        ],
+        "chemical_control": {
+          "fungicide": "Mancozeb or copper-based",
+          "active_ingredient": "Mancozeb 75% WP / Copper oxychloride 50% WP",
+          "application": "0.2-0.25% spray solution at 10-14 day intervals during humid periods."
+        },
+        "treatment": "Fungicide spray during humid periods, particularly from mid-summer onward when the disease typically appears, combined with post-harvest sanitation.",
+        "spray": {
+          "when_to_spray": "From mid-summer onward, at first symptom appearance.",
+          "frequency": "Every 10-14 days during humid weather.",
+          "timing": "Before extended wet/humid spells.",
+          "precautions": "Focus coverage on lower canopy leaves where humidity is highest and symptoms typically start."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  },
+  {
+    "crop": "Orange",
+    "land_prep": "Dig pits 60x60x60cm, 1 month before planting, on well-drained land with good aeration (citrus roots suffer severe damage from even short-term waterlogging). Fill pits with topsoil mixed with 15-20kg FYM and 300-500g single super phosphate. Spacing: 5-6m between trees depending on variety and rootstock vigor.",
+    "sowing": "Plant grafted saplings at the start of monsoon (June-July) or early spring, allowing good root establishment before the harshest summer or winter conditions. Keep the graft union well above soil level. Provide temporary shade to young saplings in their first summer to reduce transplant stress.",
+    "irrigation": "Young trees (1-3 years): irrigate every 5-7 days, roughly 15-20 litres per tree. Bearing trees: critical irrigation stages are pre-flowering (to induce uniform flowering after a brief dry spell, a deliberate stress-then-irrigate technique), fruit set, and fruit development, roughly every 10-15 days at 40-60 litres per tree. Water stress during fruit set and development is a major cause of fruit drop - maintain consistent moisture through these windows.",
+    "fertilizer": "Apply 20-25kg FYM per mature tree annually in winter. Nitrogen in 2-3 split doses through the growing season (pre-flowering, post-fruit set, and monsoon), totaling roughly 500-700g actual N per mature bearing tree. Full Phosphorus (250-300g P2O5) and Potash (400-500g K2O) as basal doses in winter. For young trees (1-4 years), use roughly one-quarter to one-half the mature tree dose, scaled up with age.",
+    "nutrient_deficiency": "Zinc deficiency (very common in citrus): classic interveinal chlorosis with veins remaining distinctly green on young leaves, small leaf size - correct with 0.5% zinc sulfate foliar spray, 2-3 sprays 15-20 days apart during new flush growth. Iron deficiency (common in alkaline/calcareous soils): similar interveinal chlorosis but on the youngest leaves specifically, veins staying green while interveinal tissue turns pale yellow to white - correct with chelated iron (Fe-EDDHA) soil drench or foliar spray.",
+    "pest": "Citrus Psyllid (critical due to HLB/greening transmission): small insects on new flush growth - control with systemic insecticide (imidacloprid) soil drench timed to new flush emergence, monitored with yellow sticky traps; prompt control is essential since this pest spreads an incurable disease. Leaf Miner: silvery serpentine trails on young leaves - insecticide spray timed to new flush. Fruit Fly: causes internal fruit rot and premature drop - use methyl eugenol traps for monitoring and bait sprays for control.",
+    "weed": "Maintain a clean basin (1-1.5m radius) around young trees through shallow hoeing or organic mulch, since young citrus trees compete poorly with weeds for water and nutrients. Mature orchards can tolerate light inter-row cover but should keep the immediate tree basin clear, especially during the flowering-to-fruit-set period.",
+    "spray": "New flush growth: insecticide spray targeting psyllid and leaf miner (systemic, imidacloprid). Monsoon/rainy season: copper bactericide spray at 15-20 day intervals for canker prevention. Twice yearly: micronutrient foliar spray (zinc + iron + manganese mix) during flush periods. Fruit fly bait spray during fruit ripening period based on trap catches.",
+    "harvesting": "Harvest when fruit reaches full variety-specific rind color and an appropriate total soluble solids (sugar) to acid ratio (variety dependent, generally TSS/acid ratio above 8-10), typically 7-12 months after flowering depending on variety and climate. Clip fruit from the tree with a short stalk using pruning shears rather than pulling, to avoid stem-end tearing which accelerates rot in storage.",
+    "diseases": [
+      {
+        "class": "Orange___Haunglongbing_(Citrus_greening)",
+        "disease": "Huanglongbing / Citrus Greening",
+        "type": "Bacterial",
+        "cause": "Caused by the bacterium Candidatus Liberibacter, spread by the Asian citrus psyllid insect vector.",
+        "symptoms": "Blotchy, asymmetric yellow mottling on leaves, small, lopsided, bitter-tasting fruit, twig dieback, and gradual tree decline.",
+        "favorable_conditions": "Spreads wherever the Asian citrus psyllid vector is present and active, especially near new flush growth.",
+        "spread": "Transmitted exclusively by the Asian citrus psyllid feeding on infected trees and then healthy trees; can also spread through infected budwood/grafting material.",
+        "survival": "The bacterium persists systemically within an infected tree's vascular system for the tree's remaining life - there is no recovery.",
+        "prevention": "Use certified disease-free nursery stock, aggressively control the psyllid vector, and remove infected trees promptly.",
+        "cultural_control": [
+          "Use only certified virus/bacteria-indexed nursery stock.",
+          "Regularly scout for symptoms and remove/destroy infected trees immediately.",
+          "Avoid moving budwood or plant material from unknown sources."
+        ],
+        "biological_control": [
+          "Parasitic wasp Tamarixia radiata has been released in some regions to help suppress psyllid populations as part of area-wide management."
+        ],
+        "chemical_control": {
+          "fungicide": "Not applicable - this is a bacterial disease with no curative treatment",
+          "active_ingredient": "Systemic insecticide (imidacloprid) is used against the VECTOR, not the disease itself",
+          "application": "Soil drench or foliar spray timed to new flush emergence to suppress psyllid populations."
+        },
+        "treatment": "There is no cure once a tree is infected. Management is entirely preventive: control the psyllid vector, and remove infected trees to prevent them becoming a further source of spread.",
+        "spray": {
+          "when_to_spray": "Timed to each new flush growth cycle, when psyllids are most active.",
+          "frequency": "Every flush cycle, roughly every 4-8 weeks depending on growth rate.",
+          "timing": "As soon as new flush emerges, before psyllids can feed and transmit.",
+          "precautions": "Vector control must be area-wide/coordinated with neighboring orchards where possible - isolated control has limited effect since psyllids move between properties."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  },
+  {
+    "crop": "Peach",
+    "land_prep": "Plough deeply and dig pits (60x60x60cm) 1 month before planting on a well-drained site, spaced 4-5m apart. Fill with topsoil mixed with 15-20kg FYM and 300g single super phosphate. Site selection must account for adequate winter chilling requirement of the chosen variety (typically 400-1000+ chill hours).",
+    "sowing": "Plant grafted saplings during dormant winter season. Ensure the specific variety's chilling requirement matches the local winter climate - inadequate chilling causes delayed, erratic, or poor flowering and fruit set the following spring. Keep graft union above soil level and stake young trees.",
+    "irrigation": "Irrigate every 10-12 days during the growing season, roughly 30-40 litres per mature tree per irrigation. Critical stages: fruit set (Stage I), then again heavily at final fruit swell (Stage III, after the pit-hardening lag phase) when most fruit growth occurs. Reduce watering close to harvest (7-10 days prior) to prevent fruit splitting and improve sugar concentration.",
+    "fertilizer": "Apply 20-25kg FYM per mature tree in winter. Nitrogen split into pre-bloom (February) and post-harvest (June-July) doses, totaling roughly 400-500g actual N per mature tree annually. Phosphorus (200g P2O5) and Potash (350-400g K2O) applied once in the dormant season, adjusted based on tree age and annual soil test recommendations.",
+    "nutrient_deficiency": "Nitrogen deficiency: overall pale foliage, thin/weak shoot growth, reduced fruit set. Iron deficiency (common in high-pH/calcareous soils): interveinal chlorosis on young leaves with veins staying green - correct with chelated iron foliar spray or soil application; note peach is particularly iron-chlorosis prone compared to other stone fruits on alkaline soils.",
+    "pest": "Peach Fruit Borer/Twig Borer: larvae tunnel into new shoots causing wilting tips ('flagging'), later into fruit - monitor with pheromone traps, apply insecticide (chlorantraniliprole) timed to egg-hatch during shoot growth and again pre-harvest. Aphids: curl new leaves, excrete honeydew - control with systemic insecticide on new spring growth or insecticidal soap for light infestations.",
+    "weed": "Maintain a mulched, weed-free basin around the trunk to reduce competition for water/nutrients and eliminate weed hosts for pests and disease. Shallow cultivation 2-3 times per season; avoid deep tillage that damages shallow peach roots.",
+    "spray": "Late dormancy (before bud break): single critical fungicide spray for leaf curl prevention - this timing cannot be missed. Bloom: fungicide for brown rot blossom blight. Fruit development: insecticide for borer at shoot-growth and pre-harvest stages, at 10-14 day intervals if pest pressure is high. Pre-harvest (2-3 weeks before): final fungicide application for brown rot on ripening fruit.",
+    "harvesting": "Harvest at full variety-specific ground/background color change (from green to yellow or cream) plus slight give when gently pressed, typically 100-150 days after bloom depending on variety. Fruit ripens unevenly on the tree, so harvest in 2-3 successive pickings over 1-2 weeks, hand-picking with a gentle twist to avoid bruising the delicate skin.",
+    "diseases": [
+      {
+        "class": "Peach___Bacterial_spot",
+        "disease": "Bacterial Spot",
+        "type": "Bacterial",
+        "cause": "Caused by the bacterium Xanthomonas arboricola pv. pruni.",
+        "symptoms": "Small, dark, water-soaked spots on leaves that may fall out leaving a 'shot-hole' appearance; fruit develops sunken, cracked, dark lesions.",
+        "favorable_conditions": "Warm, wet, windy weather, especially during and after rain events.",
+        "spread": "Spread by wind-driven rain and splashing water from infected leaves/twigs to healthy tissue.",
+        "survival": "Overwinters in twig cankers and bud scales.",
+        "prevention": "Plant less-susceptible varieties, avoid overhead irrigation, and avoid excessive nitrogen fertilization, which increases susceptibility.",
+        "cultural_control": [
+          "Avoid overhead irrigation.",
+          "Avoid excess nitrogen fertilization.",
+          "Choose less-susceptible varieties for new plantings."
+        ],
+        "biological_control": [
+          "No significant commercial biological option; copper is the primary organic-compatible tool."
+        ],
+        "chemical_control": {
+          "fungicide": "Copper-based bactericide",
+          "active_ingredient": "Copper oxychloride / Copper hydroxide",
+          "application": "0.2-0.3% spray solution during dormant season and early growing season."
+        },
+        "treatment": "Bactericides are preventive, not curative - apply before symptoms are severe; once established, focus shifts to reducing spread and improving conditions for next season.",
+        "spray": {
+          "when_to_spray": "During dormant season and again at early growing season (before symptoms are severe).",
+          "frequency": "2-3 applications through the susceptible period.",
+          "timing": "Before rain events when possible.",
+          "precautions": "Copper can cause fruit russeting if overused late in the season - follow label timing restrictions closely."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  },
+  {
+    "crop": "Pepper (Bell)",
+    "land_prep": "Plough field 2-3 times and prepare raised beds (15-20cm high) for good drainage, since pepper roots are sensitive to waterlogging. Apply 15-20 tonnes/ha well-decomposed FYM during field preparation, 2-3 weeks before transplanting, incorporated well into the top 20-25cm of soil.",
+    "sowing": "Nursery sowing timing: Kharif crop - nursery sown May-June, transplanted June-July; Rabi crop (most common) - nursery sown September-October, transplanted October-November. Raise nursery seedlings for 4-5 weeks (seedlings ready at 4-6 true leaf stage) in a protected nursery bed or trays. Transplant at 45-60cm row spacing and 30-45cm plant spacing, ideally in the cool of early morning or evening to reduce transplant shock; water immediately after transplanting.",
+    "irrigation": "Light, frequent irrigation every 5-7 days is preferred over heavy infrequent watering, as pepper has a shallow root system sensitive to both drought stress and waterlogging. Critical stages: flowering and fruit development - water stress during these stages causes flower/fruit drop. Drip irrigation with mulch is ideal for consistent moisture and disease reduction (keeps foliage dry).",
+    "fertilizer": "Apply full Phosphorus (60kg P2O5/ha) and half of Potash (30kg K2O/ha of a total 60kg/ha) as basal dose at transplanting. Nitrogen (total roughly 100-120kg N/ha) and remaining Potash split into 2-3 top dressings at 20-25 day intervals during vegetative growth, flowering, and fruit development stages.",
+    "nutrient_deficiency": "Calcium deficiency causes Blossom End Rot: a dark, sunken, leathery patch at the fruit's blossom end - this is usually caused by irregular/inconsistent soil moisture disrupting calcium uptake, NOT low soil calcium alone, so the primary fix is even, consistent watering (mulch helps); a calcium nitrate foliar spray can supplement but does not replace fixing the watering pattern. Nitrogen deficiency: overall pale, stunted plants with reduced fruit set.",
+    "pest": "Aphids and Thrips: both damage young growth directly AND transmit viral diseases (a bigger threat than direct feeding damage) - monitor with yellow (aphids) and blue (thrips) sticky traps, apply insecticide (imidacloprid or spinosad) at first sign of infestation before populations build and virus spread accelerates. Fruit Borer: larvae bore into developing fruit - apply insecticide (chlorantraniliprole) at flowering to early fruiting stage, timed to egg-hatch.",
+    "weed": "Hand-weed or hoe at 20-25 and again at 40-45 days after transplanting, the two periods of peak weed competition. Plastic mulch is highly effective and commonly used - it suppresses weeds almost completely, conserves soil moisture, and helps maintain even moisture for calcium uptake (reducing blossom end rot).",
+    "spray": "First bacterial spot symptoms: copper bactericide spray, repeated at 7-10 day intervals during wet/humid weather. Flowering to early fruiting: insecticide spray for fruit borer and aphid/thrips control based on scouting, roughly every 10-14 days if pest pressure is sustained. Avoid spraying during peak flowering hours to protect pollinators where relevant.",
+    "harvesting": "Harvest when fruit reaches full mature size for the variety and desired color stage (green for immediate market, or allowed to ripen further to red/yellow/orange for premium sale and higher sugar content), typically 60-90 days after transplanting. Pick with a short stem attached using a sharp knife or shears (pulling can damage the brittle plant), repeated every 7-10 days over an extended harvest period as fruit matures continuously.",
+    "diseases": [
+      {
+        "class": "Pepper,_bell___Bacterial_spot",
+        "disease": "Bacterial Spot",
+        "type": "Bacterial",
+        "cause": "Caused by Xanthomonas campestris pv. vesicatoria.",
+        "symptoms": "Small, water-soaked spots on leaves turning brown/necrotic with a yellow halo; fruit develops raised, scabby, dark brown spots.",
+        "favorable_conditions": "Warm, humid, wet weather, worsened by overhead irrigation.",
+        "spread": "Spread by rain splash, contaminated tools/hands, and infected seed.",
+        "survival": "Survives on infected seed, crop debris, and volunteer plants between seasons.",
+        "prevention": "Use certified disease-free seed and transplants; avoid overhead watering and working in fields when foliage is wet.",
+        "cultural_control": [
+          "Use certified disease-free seed/transplants.",
+          "Avoid overhead watering.",
+          "Avoid handling/working plants when wet, which spreads bacteria on hands and tools."
+        ],
+        "biological_control": [
+          "No strong commercial biological option; copper remains the main organic-compatible tool."
+        ],
+        "chemical_control": {
+          "fungicide": "Copper-based bactericide (often combined with Mancozeb)",
+          "active_ingredient": "Copper oxychloride + Mancozeb",
+          "application": "0.2-0.3% spray solution at 7-10 day intervals from first symptoms."
+        },
+        "treatment": "Copper-based bactericide program starting at first symptoms, combined with sanitation practices, since bactericides only slow spread rather than cure infected tissue.",
+        "spray": {
+          "when_to_spray": "At first symptoms.",
+          "frequency": "Every 7-10 days in wet weather.",
+          "timing": "Before forecast rain when possible.",
+          "precautions": "Rotate/combine with mancozeb to reduce bacterial resistance to copper."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  },
+  {
+    "crop": "Potato",
+    "land_prep": "Deep plough 2-3 times to achieve fine, loose, well-aerated tilth - this is especially critical for potato since compacted soil directly restricts tuber expansion and causes misshapen tubers. Level the field and form ridges/furrows 60cm apart for planting, irrigation, and later earthing-up operations. Apply well-decomposed FYM (20-25 tonnes/ha) during land preparation.",
+    "sowing": "Plant certified, disease-free seed tubers (35-40g each, or cut larger tubers into 2-3 pieces each with at least 2 eyes, cured for 1-2 days before planting) in ridges/rows 60cm apart with plant spacing of 20-25cm, at 5-8cm depth. Typically planted in the Rabi season (October-November) in most of the Indian plains, or as the primary crop in hill regions during spring.",
+    "irrigation": "First (light) irrigation immediately after planting to aid sprouting, then every 7-10 days. Critical stages: tuber initiation (30-45 days after planting) and tuber bulking (45-75 days) - water stress during bulking is the single biggest cause of yield loss in potato. Maintain consistent moisture (avoid dry-wet cycles which cause cracked/misshapen tubers). Stop irrigation 10-15 days before harvest to allow skin-set and reduce storage rot.",
+    "fertilizer": "Recommended dose roughly NPK 150:80:100 kg/ha in high-yield intensive regions (adjust by soil test and target yield). Apply full Phosphorus and Potash plus half of Nitrogen as basal dose at planting, placed in the furrow below the seed piece. Remaining Nitrogen top-dressed at earthing-up (25-30 days after planting), applied just before ridging up soil around the plants.",
+    "nutrient_deficiency": "Potassium deficiency: marginal leaf scorch/browning on older leaves, reduced tuber size and poor storage quality (potato has a high potash requirement relative to other crops) - correct with adequate basal Potash and, if needed, a foliar 1% potassium sulfate spray during bulking. Magnesium deficiency: interveinal yellowing on older leaves - correct with magnesium sulfate foliar spray. Both are more common in light sandy soils with high rainfall/irrigation leaching.",
+    "pest": "Aphids: direct feeding damage is minor, but aphids are the primary vector for potato viral diseases (PVY, PLRV) which cause severe yield/quality loss in seed potato - control with systemic insecticide (imidacloprid) especially in seed-potato-growing areas. Potato Tuber Moth: larvae bore into tubers both in the field (through exposed/cracked soil) and severely in storage - proper earthing-up to cover tubers fully prevents field infestation, and clean, well-managed storage with pheromone traps controls storage losses.",
+    "weed": "One hand-weeding/hoeing before earthing-up, around 25-30 days after planting. The earthing-up operation itself (mounding soil around the base of plants) serves a dual purpose - it buries small emerging weeds AND is essential to prevent tuber greening (light exposure turns tuber skin green and produces toxic solanine).",
+    "spray": "Preventive fungicide spray for late blight should begin BEFORE symptoms appear, triggered by weather forecasts of cool humid conditions (not after disease is visible, when control becomes much harder), repeated every 7-10 days through the vegetative period in blight-prone regions or seasons. Insecticide spray for aphid vector control especially critical in seed potato production, applied at first aphid detection.",
+    "harvesting": "Harvest when haulms (above-ground foliage) turn yellow and dry naturally, indicating the crop has reached maturity, typically 90-120 days after planting depending on variety. For best storage quality, allow 1-2 weeks after haulm death before lifting to let tuber skins 'set' (thicken and toughen), reducing skinning damage and improving storage life significantly.",
+    "diseases": [
+      {
+        "class": "Potato___Early_blight",
+        "disease": "Early Blight",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Alternaria solani.",
+        "symptoms": "Concentric target-ring brown spots appearing on older (lower) leaves first, gradually spreading upward; dark sunken tuber lesions in storage.",
+        "favorable_conditions": "Warmer temperatures (24-29°C) with alternating wet and dry periods; often appears later in the season on aging plants.",
+        "spread": "Spores splash and blow from infected soil/debris and lower leaves onto new foliage.",
+        "survival": "Survives in soil and infected plant debris between seasons.",
+        "prevention": "2-3 year crop rotation away from potato/tomato family; ensure adequate plant nutrition since stressed plants are more susceptible.",
+        "cultural_control": [
+          "Rotate away from potato/tomato family crops for 2-3 years.",
+          "Maintain adequate plant nutrition, especially nitrogen.",
+          "Remove volunteer potato plants that can harbor the fungus."
+        ],
+        "biological_control": [
+          "Bacillus-based biofungicides can offer partial suppression as part of an IPM program."
+        ],
+        "chemical_control": {
+          "fungicide": "Mancozeb or Chlorothalonil",
+          "active_ingredient": "Mancozeb 75% WP / Chlorothalonil 75% WP",
+          "application": "0.2-0.25% spray solution at first symptoms."
+        },
+        "treatment": "Fungicide at first symptoms, repeated every 7-10 days, combined with crop rotation and good plant nutrition to reduce susceptibility.",
+        "spray": {
+          "when_to_spray": "At first symptoms on lower leaves.",
+          "frequency": "Every 7-10 days.",
+          "timing": "Consistent schedule rather than weather-triggered, since disease progresses steadily once established.",
+          "precautions": "Don't neglect lower/older leaves during spraying - that's where infection starts and progresses from."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Potato___Late_blight",
+        "disease": "Late Blight",
+        "type": "Fungal (Oomycete)",
+        "cause": "Caused by Phytophthora infestans - historically responsible for the Irish Potato Famine.",
+        "symptoms": "Dark, water-soaked, rapidly expanding lesions on leaves with white fungal growth on the underside; reddish-brown dry rot in tubers.",
+        "favorable_conditions": "Cool (10-20°C), humid/wet weather; the single most destructive potato disease when conditions are favorable.",
+        "spread": "Airborne spores spread extremely rapidly over long distances during cool, humid, wet weather; can destroy a field within days.",
+        "survival": "Survives in infected seed tubers, volunteer plants, and cull piles between seasons - does not survive well in dead plant debris alone.",
+        "prevention": "Plant resistant varieties, use certified disease-free seed, destroy volunteer potato plants and cull piles that can harbor the pathogen.",
+        "cultural_control": [
+          "Use certified, disease-free seed tubers only.",
+          "Destroy volunteer potato plants and cull piles promptly.",
+          "Improve field drainage and airflow to reduce humidity."
+        ],
+        "biological_control": [
+          "No significant commercial biological control effective against active outbreaks; prevention is the primary non-chemical strategy."
+        ],
+        "chemical_control": {
+          "fungicide": "Mancozeb (protectant) or Metalaxyl+Mancozeb (systemic)",
+          "active_ingredient": "Mancozeb 75% WP / Metalaxyl-M + Mancozeb",
+          "application": "0.2-0.25% spray solution, applied BEFORE symptoms during high-risk weather forecasts."
+        },
+        "treatment": "Preventive fungicide is essential - waiting until symptoms are visible is often too late to save the crop, given how fast this disease spreads under favorable conditions.",
+        "spray": {
+          "when_to_spray": "BEFORE symptoms appear, triggered by weather forecasts of cool humid conditions.",
+          "frequency": "Every 7-10 days during high-risk periods.",
+          "timing": "Ahead of forecast rain/humid spells, not after symptoms show.",
+          "precautions": "This is the single most time-critical spray decision in potato - a delay of even a few days during a favorable-weather window can mean losing the crop."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  },
+  {
+    "crop": "Raspberry",
+    "land_prep": "Prepare well-drained soil with pH 5.5-6.5, incorporating generous organic matter 1-2 months before planting, since raspberry roots are shallow and sensitive to both waterlogging and drought. Set up a trellis support system (wire strung between posts) for canes before or immediately at planting.",
+    "sowing": "Plant dormant bare-root canes or tissue-culture plants in early spring, spaced 45-60cm within rows and 2-2.5m between rows for good air circulation and machine/hand access. Cut canes back to 15-20cm after planting to encourage strong root establishment before top growth.",
+    "irrigation": "Shallow, fibrous roots require regular watering, roughly twice a week (2.5-5cm water per week) in dry periods, increased in frequency during fruit development. Drip irrigation is strongly preferred over overhead sprinklers to keep foliage dry, since wet foliage significantly increases fungal disease risk.",
+    "fertilizer": "Apply balanced fertilizer or well-rotted compost in early spring just before new growth begins, with a lighter second application immediately after the harvest season ends. Avoid excess Nitrogen, which promotes vigorous cane (vegetative) growth at the expense of flowering and fruiting, and can also increase disease susceptibility from dense foliage.",
+    "nutrient_deficiency": "Iron deficiency (common in alkaline soils): interveinal yellowing on young leaves with veins remaining green - correct with soil pH adjustment (sulfur) for a long-term fix, plus chelated iron foliar spray for quick relief. Potassium deficiency: scorched/browned leaf margins, reduced fruit size - correct with potassium sulfate soil application.",
+    "pest": "Raspberry Beetle: adult beetles feed on flowers, but the larvae feeding inside developing fruit cause the most damage (grub visible in picked fruit) - apply insecticide at the flowering to early fruit-set window specifically to prevent larvae from entering fruit, since once inside they cannot be controlled. Aphids: curl new growth and can transmit viral diseases - control with insecticidal soap or systemic insecticide on new spring growth.",
+    "weed": "Heavy organic mulch (7-10cm) along rows is the primary weed control method, since raspberry's shallow, spreading root system is easily damaged by cultivation/hoeing. Hand-pull any weeds emerging close to canes where mulch coverage is thin.",
+    "spray": "Bud break: fungicide spray for disease sanitation. Pre-bloom: second fungicide application for leaf spot/cane blight prevention in humid regions, at 10-14 day intervals if wet weather continues. Flowering: insecticide spray specifically timed for raspberry beetle control to prevent larval entry into developing fruit.",
+    "harvesting": "Harvest when berries turn fully colored (deep red, black, or gold depending on variety) and detach easily from the white core/receptacle with a gentle pull - berries that resist pulling are not yet ripe. Typically 60-70 days after flowering. Pick every 2-3 days during peak season since ripe berries deteriorate quickly (1-2 days shelf life at room temperature); refrigerate immediately after picking.",
+    "diseases": [
+      {
+        "class": "Raspberry___Leaf_spot",
+        "disease": "Raspberry Leaf Spot",
+        "type": "Fungal",
+        "cause": "Caused by a fungal pathogen affecting raspberry foliage.",
+        "symptoms": "Small purplish-brown spots on leaves that can merge and cause premature leaf drop in humid conditions.",
+        "favorable_conditions": "Humid conditions with extended leaf wetness.",
+        "spread": "Spores splash from infected leaves onto new foliage during wet conditions.",
+        "survival": "Survives on infected leaf debris and canes between seasons.",
+        "prevention": "Improve air circulation through cane thinning/pruning to reduce canopy humidity.",
+        "cultural_control": [
+          "Thin canes to improve air circulation.",
+          "Remove and destroy infected leaf debris after harvest."
+        ],
+        "biological_control": [
+          "No significant commercial biological option available."
+        ],
+        "chemical_control": {
+          "fungicide": "General-purpose fungicide (captan-based)",
+          "active_ingredient": "Captan 50% WP",
+          "application": "As per label, at first symptoms."
+        },
+        "treatment": "Preventive fungicide at first symptoms combined with cane thinning for better airflow.",
+        "spray": {
+          "when_to_spray": "At bud break for disease sanitation, then at first symptoms.",
+          "frequency": "10-14 day intervals if wet weather continues.",
+          "timing": "Before extended wet spells.",
+          "precautions": "Combine with cultural control (thinning) - fungicide alone in a dense, humid canopy gives weaker results."
+        },
+        "in_trained_model": false,
+        "model_note": "Not among the 38 classes in the PlantVillage image-detection dataset. Provided here for chatbot/Q&A use only."
+      },
+      {
+        "class": "Raspberry___Cane_blight",
+        "disease": "Cane Blight",
+        "type": "Fungal",
+        "cause": "Fungal pathogen entering primarily through pruning wounds.",
+        "symptoms": "Wilting and dieback of canes, often starting at a wound site.",
+        "favorable_conditions": "Wet weather during/after pruning; wounds left unprotected.",
+        "spread": "Spores enter through fresh pruning wounds and other wound sites, then colonize the cane.",
+        "survival": "Survives in infected cane tissue left in the planting.",
+        "prevention": "Prune during dry weather and disinfect tools between plants.",
+        "cultural_control": [
+          "Prune during dry weather only.",
+          "Disinfect pruning tools between plants.",
+          "Remove and destroy infected canes promptly."
+        ],
+        "biological_control": [
+          "No significant commercial biological option; sanitation is the primary non-chemical tool."
+        ],
+        "chemical_control": {
+          "fungicide": "General-purpose fungicide applied to pruning wounds",
+          "active_ingredient": "Captan-based wound treatment",
+          "application": "Applied to fresh pruning cuts as a protectant."
+        },
+        "treatment": "Prevention through proper pruning hygiene is far more effective than trying to cure established cane infections.",
+        "spray": {
+          "when_to_spray": "At pruning time, applied to cuts.",
+          "frequency": "Every pruning session.",
+          "timing": "Immediately after making cuts.",
+          "precautions": "Never prune in wet weather - wounds are far more vulnerable to infection when wet."
+        },
+        "in_trained_model": false,
+        "model_note": "Not among the 38 classes in the PlantVillage image-detection dataset. Provided here for chatbot/Q&A use only."
+      }
+    ]
+  },
+  {
+    "crop": "Soybean",
+    "land_prep": "Plough field 2-3 times to achieve fine tilth with good drainage, as soybean is notably sensitive to waterlogging (yield loss within 48-72 hours of standing water during vegetative stages). Apply well-decomposed FYM/compost during the last ploughing. Level the field to avoid water stagnation during monsoon sowing.",
+    "sowing": "Sow seeds 3-4cm deep in rows 30-45cm apart with plant spacing of 5-10cm, at monsoon onset (June-July) for the Kharif crop, when soil has adequate moisture. Treat seed with Rhizobium japonicum culture before sowing (if the field hasn't grown soybean recently) to ensure good nodulation and natural Nitrogen fixation. Seed rate: roughly 65-80kg/ha depending on seed size and germination percentage.",
+    "irrigation": "Soybean is predominantly rainfed as a Kharif (monsoon season) crop in most growing regions. If supplemental irrigation is available, the two most critical stages are flowering (R1-R2) and pod filling (R3-R5) - a single well-timed irrigation during a dry spell at either of these stages can significantly reduce yield loss, since moisture stress at flowering causes flower/pod abortion.",
+    "fertilizer": "As a legume, soybean fixes a substantial portion of its own Nitrogen needs through root nodule bacteria (Rhizobium) once properly inoculated - apply only a small 'starter' Nitrogen dose (roughly 20kg N/ha) to support early growth before nodulation becomes fully active. Apply full Phosphorus (roughly 60kg P2O5/ha, important for nodulation and root development) and Potash (roughly 40kg K2O/ha) as basal dose at sowing.",
+    "nutrient_deficiency": "Iron Deficiency Chlorosis (common in high-pH/calcareous soils): distinct interveinal yellowing on young upper leaves with veins staying green, can progress to whitening and leaf death in severe cases - correct with foliar chelated iron spray; choosing iron-efficient varieties helps in known problem soils. Poor Nodulation (functional Nitrogen deficiency): overall pale, stunted plants despite adequate soil N availability - usually indicates failed/poor Rhizobium inoculation; ensure fresh, properly stored inoculant is used at sowing.",
+    "pest": "Girdle Beetle: adult beetles girdle (cut a ring around) the stem, larvae then bore inside causing the plant above the girdle to wilt and die - remove and destroy affected plants promptly (girdled stems cannot recover) along with a timed insecticide application at first sign of adult activity. Whitefly: direct feeding damage is secondary to its role as the Yellow Mosaic Virus vector - insecticide control (or neem-based spray) is important primarily to limit virus spread, not just direct feeding loss.",
+    "weed": "The critical weed-free period is the first 30-45 days after sowing, when soybean's slower initial canopy closure makes it especially vulnerable to weed competition. One or two hand-weedings during this window, or a pre-emergence herbicide application within 2-3 days of sowing, protects yield significantly; after canopy closure, soybean naturally suppresses most weed growth.",
+    "spray": "First sign of girdle beetle or whitefly activity: targeted insecticide spray, repeated after 10-15 days if pest pressure continues. Rust-prone humid conditions during pod-filling: preventive fungicide spray (tebuconazole), repeated once after 15 days if disease is confirmed present. Total sprays typically kept minimal (1-3 per season) given soybean's generally lower pest/disease pressure compared to vegetable crops.",
+    "harvesting": "Harvest when pods turn brown and dry and leaves begin naturally yellowing and shedding, typically 90-120 days after sowing depending on variety maturity group. Harvest at the correct seed moisture (around 13-15%) to minimize shattering losses (pods splitting open and dropping seed) - both too-early (green, high-moisture) and too-late (over-dry, brittle) harvesting increase losses.",
+    "diseases": [
+      {
+        "class": "Soybean___Yellow_mosaic_virus",
+        "disease": "Yellow Mosaic Virus",
+        "type": "Viral",
+        "cause": "A viral disease spread by the whitefly vector.",
+        "symptoms": "Irregular yellow mosaic/mottled patterns on leaves, stunted plants, reduced pod formation.",
+        "favorable_conditions": "Presence and activity of whitefly populations.",
+        "spread": "Transmitted exclusively by whitefly feeding on infected plants and then healthy plants.",
+        "survival": "Persists systemically within infected plants; whiteflies can carry it between fields and seasons via alternate hosts.",
+        "prevention": "Use resistant/tolerant varieties where available; manage whitefly populations.",
+        "cultural_control": [
+          "Remove and destroy severely infected plants early to reduce virus source.",
+          "Control weeds that can harbor whitefly and virus between seasons."
+        ],
+        "biological_control": [
+          "Natural whitefly predators (ladybird beetles, lacewings) can help suppress vector populations as part of an IPM program."
+        ],
+        "chemical_control": {
+          "fungicide": "Not applicable - viral disease with no curative treatment",
+          "active_ingredient": "Systemic insecticide (imidacloprid) targets the whitefly VECTOR, not the virus itself",
+          "application": "As per label, applied to manage whitefly population, particularly early in the crop cycle."
+        },
+        "treatment": "No cure exists once infected - management is entirely preventive/vector-focused; remove infected plants promptly to limit spread.",
+        "spray": {
+          "when_to_spray": "At first sign of whitefly activity.",
+          "frequency": "Per label interval if whitefly pressure continues.",
+          "timing": "Early in the crop cycle before virus can establish widely.",
+          "precautions": "Once symptoms appear, spraying an infected plant won't cure it - focus on protecting still-healthy plants nearby."
+        },
+        "in_trained_model": false,
+        "model_note": "Not among the 38 classes in the PlantVillage image-detection dataset. Provided here for chatbot/Q&A use only."
+      },
+      {
+        "class": "Soybean___Rust",
+        "disease": "Soybean Rust",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Phakopsora pachyrhizi.",
+        "symptoms": "Small reddish-brown pustules mainly on leaf undersides.",
+        "favorable_conditions": "Humid weather, favored during the pod-filling stage.",
+        "spread": "Wind-blown spores can travel long distances between fields and regions.",
+        "survival": "Does not overwinter well in most regions; reintroduced via long-distance wind-blown spores or on alternate legume hosts.",
+        "prevention": "Monitor weather forecasts during pod-filling stage in humid regions; use resistant varieties where available.",
+        "cultural_control": [
+          "Monitor fields closely during humid pod-filling periods.",
+          "Avoid late planting that pushes pod-filling into peak humid season where rust risk is highest."
+        ],
+        "biological_control": [
+          "No significant commercial biological option available."
+        ],
+        "chemical_control": {
+          "fungicide": "Tebuconazole",
+          "active_ingredient": "Tebuconazole 25.9% EC",
+          "application": "As per label, applied if disease-favorable weather persists during pod-filling."
+        },
+        "treatment": "Preventive fungicide (tebuconazole) if humid conditions persist during the vulnerable pod-filling stage.",
+        "spray": {
+          "when_to_spray": "During humid pod-filling stage if disease is confirmed present in the region.",
+          "frequency": "Repeat once after 15 days if disease pressure continues.",
+          "timing": "Based on regional disease monitoring/forecasting where available.",
+          "precautions": "Regional rust monitoring networks (where available) are the best guide for spray timing - reactive spraying alone is often too late given rapid spread."
+        },
+        "in_trained_model": false,
+        "model_note": "Not among the 38 classes in the PlantVillage image-detection dataset. Provided here for chatbot/Q&A use only."
+      }
+    ]
+  },
+  {
+    "crop": "Squash",
+    "land_prep": "Prepare raised beds or mounds/hills (each mound roughly 30cm diameter, spaced per variety) with generous well-decomposed FYM mixed into the planting hole, 2-3 weeks before sowing. Ensure good drainage, as squash roots and stems are sensitive to waterlogging, which promotes root and crown rot.",
+    "sowing": "Sow in warm weather after risk of frost has passed - typically February-March (summer crop) or June-July (Kharif/monsoon crop) depending on region. Direct-seed 2-3 seeds per mound/hill at 2-3cm depth, spaced 1-1.5m apart (vining types need more space than bush types). After germination (5-10 days), thin to the single strongest seedling per hill to avoid overcrowding and competition.",
+    "irrigation": "Water every 5-7 days depending on soil type and weather, increasing frequency during flowering and fruit development when water demand peaks. Avoid overhead watering (wets foliage, promotes fungal disease); drip or careful furrow irrigation directed at the root zone is preferred, keeping leaves dry.",
+    "fertilizer": "Apply FYM at planting (mixed into each hill). Nitrogen in split doses - basal at planting and a top dressing at flowering onset. Full Phosphorus and Potash as basal dose. Be cautious with excess Nitrogen, which drives excessive vine/leaf growth at the expense of flowering and fruit set - a common mistake with cucurbit crops.",
+    "nutrient_deficiency": "Nitrogen deficiency: pale, stunted vines with reduced leaf size and slow growth. Potassium deficiency: yellowing/browning leaf margins and poor fruit development/quality - correct through balanced fertilizer application guided by soil test, since both deficiency and Nitrogen excess (opposite problem) commonly occur in cucurbits if fertilization is not carefully managed.",
+    "pest": "Squash Bug: adults and nymphs suck sap causing wilting and yellowing, congregate at the base of plants - hand-pick egg masses (found on leaf undersides) and adults in small plantings, or apply insecticide for larger infestations. Cucumber Beetle: feeds on leaves and flowers AND transmits bacterial wilt disease (which is often more damaging than direct feeding) - monitor and control early with insecticide, since preventing vector feeding is key to preventing wilt disease spread.",
+    "weed": "Weed control is most critical in the first 3-4 weeks after sowing, before the vigorous vining growth habit naturally shades out and suppresses most weeds. Use mulch (organic or plastic) or shallow hoeing during this establishment period; minimal weeding needed once vines spread and cover the ground.",
+    "spray": "First sign of powdery or downy mildew: fungicide spray, repeated at 7-10 day intervals during humid weather since both diseases spread rapidly once established. Insecticide spray targeted at cucumber beetle during early vine growth (when plants are most vulnerable to bacterial wilt transmission), continuing through flowering with care to avoid spraying open flowers to protect pollinators.",
+    "harvesting": "Summer squash: harvest young and tender (small size, glossy thin skin, seeds not yet hardened) every 2-3 days, since delayed harvest quickly produces oversized, seedy, less palatable fruit and also signals the plant to slow further fruit production. Winter squash: left on the vine until fully mature with hard rind and deep color, typically 80-100 days after sowing, then cured in a warm dry place for 1-2 weeks before storage to extend shelf life.",
+    "diseases": [
+      {
+        "class": "Squash___Powdery_mildew",
+        "disease": "Powdery Mildew",
+        "type": "Fungal",
+        "cause": "Caused by fungi in the Podosphaera/Erysiphe group.",
+        "symptoms": "White, powdery fungal patches on the upper and lower leaf surfaces, spreading to cover most of the leaf in severe cases.",
+        "favorable_conditions": "Warm days (20-30°C) combined with high humidity at night, even without free water on leaves.",
+        "spread": "Airborne spores spread from infected leaves to healthy foliage; does not require leaf wetness to spread, unlike most fungal diseases.",
+        "survival": "Survives on plant debris and can persist on volunteer cucurbit plants between seasons.",
+        "prevention": "Choose powdery-mildew-resistant squash varieties; ensure adequate plant spacing for airflow; avoid excess nitrogen fertilization.",
+        "cultural_control": [
+          "Ensure adequate plant spacing for airflow.",
+          "Avoid excess nitrogen fertilization, which promotes susceptible new growth.",
+          "Choose resistant varieties where available."
+        ],
+        "biological_control": [
+          "Bacillus subtilis or potassium bicarbonate-based biofungicides offer partial suppression as part of an IPM program."
+        ],
+        "chemical_control": {
+          "fungicide": "Sulfur-based or systemic fungicide",
+          "active_ingredient": "Wettable sulfur 80% WP / Myclobutanil 10% WP",
+          "application": "0.2-0.3% spray solution at 7-10 day intervals."
+        },
+        "treatment": "Fungicide at first symptoms, repeated every 7-10 days; resistant varieties reduce but don't eliminate the need for spray in high-pressure seasons.",
+        "spray": {
+          "when_to_spray": "At first symptoms.",
+          "frequency": "Every 7-10 days.",
+          "timing": "Early morning to avoid sulfur leaf burn in hot weather.",
+          "precautions": "Avoid spraying open flowers with broad-spectrum products to protect pollinators."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  },
+  {
+    "crop": "Strawberry",
+    "land_prep": "Prepare raised beds (15-20cm high) with well-drained, organic-matter-rich soil, 3-4 weeks before planting. Black plastic mulch over the beds is standard commercial practice - it suppresses weeds, keeps developing fruit clean and off wet soil (reducing rot), and warms the soil for earlier growth.",
+    "sowing": "Plant runners/daughter plants (not seed, for most commercial varieties) in September-October in Indian plains conditions, at 30x30cm spacing through holes in the plastic mulch. Critical planting detail: keep the crown exactly at soil level - planting too deep causes crown rot, too shallow causes the crown and roots to dry out.",
+    "irrigation": "Frequent, light irrigation (drip strongly preferred) every 2-4 days, since strawberry roots are very shallow (mostly top 15-20cm). Critical stages: flowering and fruit development - water stress during these stages directly reduces berry size and yield. Avoid wetting foliage and fruit during irrigation, which significantly increases fungal disease risk (grey mold especially).",
+    "fertilizer": "Apply FYM during bed preparation. Nitrogen and Potash applied in split doses through the growing season - moderate Nitrogen during vegetative establishment, then shift toward higher Potash proportion during flowering and fruiting, since Potash strongly influences fruit size, color, and sugar content in strawberry. Phosphorus mainly applied as a single basal dose for root establishment.",
+    "nutrient_deficiency": "Iron deficiency (common in alkaline soils): interveinal chlorosis on young leaves with veins staying green - correct with chelated iron foliar spray. Boron deficiency: poor fruit set, small deformed/lumpy berries with uneven seed distribution - correct with a dilute (0.1%) borax foliar spray at flowering, applied carefully as boron has a narrow safe application range.",
+    "pest": "Mites (especially spider mites): cause fine stippling/bronzing on leaves, thrive in hot dry conditions - monitor leaf undersides regularly and apply a miticide at early infestation before populations explode (mites reproduce very rapidly in warm weather). Slugs: damage ripening fruit that contacts soil, especially in wet conditions - plastic/straw mulch that lifts fruit off bare soil significantly reduces this damage.",
+    "weed": "Black plastic mulch is the standard and highly effective weed control method, since strawberry's shallow root system is easily damaged by cultivation. Hand-weed any gaps around planting holes or where mulch has torn; this minimal manual effort is usually sufficient given the mulch coverage.",
+    "spray": "At flowering: fungicide spray for grey mold prevention (most critical timing, as infected flowers become the entry point for fruit rot later), repeated at 7-10 day intervals through fruiting in humid conditions. Miticide/insecticide applied as needed based on regular scouting rather than a fixed schedule, since mite/pest pressure varies significantly with weather.",
+    "harvesting": "Harvest when berries show at least 75% red coloration (strawberries do not ripen further after picking, unlike some fruits), typically 30-40 days after flowering. Pick every 2-3 days during peak season in cool morning hours, with the green calyx (cap) and a short stem attached, which extends shelf life and reduces handling damage to the delicate fruit.",
+    "diseases": [
+      {
+        "class": "Strawberry___Leaf_scorch",
+        "disease": "Leaf Scorch",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Diplocarpon earlianum.",
+        "symptoms": "Small, irregular, purplish-red spots on leaves that enlarge and merge, giving leaves a scorched, burnt appearance.",
+        "favorable_conditions": "Warm, humid weather with extended leaf wetness from rain or overhead irrigation.",
+        "spread": "Spores splash from infected leaf debris onto new foliage during wet conditions.",
+        "survival": "Survives in old infected leaves left in the planting after harvest.",
+        "prevention": "Remove and destroy old infected leaves after harvest (renovation); avoid overhead irrigation in favor of drip.",
+        "cultural_control": [
+          "Remove old infected leaves after harvest (a practice called 'renovation').",
+          "Switch from overhead to drip irrigation.",
+          "Ensure adequate plant spacing for air circulation."
+        ],
+        "biological_control": [
+          "No significant commercial biological option; sanitation and irrigation changes are the primary non-chemical tools."
+        ],
+        "chemical_control": {
+          "fungicide": "Captan or Myclobutanil",
+          "active_ingredient": "Captan 50% WP / Myclobutanil 10% WP",
+          "application": "0.2% spray solution at first symptoms."
+        },
+        "treatment": "Fungicide at first symptoms combined with post-harvest leaf removal and a switch to drip irrigation for lasting control.",
+        "spray": {
+          "when_to_spray": "At first symptoms.",
+          "frequency": "Every 10-14 days in humid conditions.",
+          "timing": "Before extended wet spells.",
+          "precautions": "Post-harvest renovation (removing old leaves) is often more impactful long-term than spraying alone."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "land_prep": "Plough field 2-3 times and prepare raised beds for good drainage. Apply well-decomposed FYM (20-25 tonnes/ha) during field preparation, 2-3 weeks before transplanting, incorporated into the top 20-25cm of soil.",
+    "sowing": "Nursery sowing timing depends on the season: Kharif crop - nursery sown June-July, transplanted July-August; Rabi crop (most common in Indian plains) - nursery sown September-October, transplanted October-November; Summer crop (warmer regions) - nursery sown November-December, transplanted December-January. Raise nursery seedlings for 4-5 weeks (ready at 4-6 true leaf stage) in a protected nursery. Transplant at 60x45cm spacing (wider for indeterminate/staked varieties, closer for determinate bush types), ideally in evening or cloudy weather to reduce transplant shock. Staking or caging is strongly recommended for indeterminate varieties to keep fruit off the ground and improve air circulation.",
+    "irrigation": "Irrigate every 5-7 days depending on season and soil type. Critical stages: flowering, fruit set, and fruit development - maintaining CONSISTENT soil moisture through these stages is essential, since irregular watering (dry periods followed by heavy watering) is the primary cause of both blossom end rot and fruit cracking, two of the most common tomato quality problems.",
+    "fertilizer": "Apply full Phosphorus (roughly 80kg P2O5/ha) and half of Potash (30kg of a total 60kg K2O/ha) as basal dose at transplanting. Nitrogen (total roughly 120kg N/ha) and remaining Potash split into 2-3 top dressings at 20-25 day intervals during vegetative growth, flowering, and fruit development. Increase Potash proportion during fruiting for better fruit quality and firmness.",
+    "nutrient_deficiency": "Calcium deficiency causes Blossom End Rot: a dark, sunken, leathery lesion at the fruit's blossom end (bottom) - primarily caused by inconsistent soil moisture disrupting calcium transport within the plant rather than low soil calcium itself, so the main fix is even, consistent watering with mulch; calcium nitrate foliar spray can help as a supplement. Potassium deficiency: yellowing/browning leaf margins and uneven fruit ripening (patches that stay green or yellow near the stem, called 'yellow shoulder') - correct with adequate Potash fertilization and foliar 1% potassium sulfate spray during fruiting if symptoms appear.",
+    "pest": "Fruit Borer (Helicoverpa): larvae bore directly into developing fruit, one of the most economically damaging tomato pests - apply insecticide (chlorantraniliprole or emamectin benzoate) timed to egg-hatch at flowering to early fruiting, monitored with pheromone traps. Whitefly: direct feeding weakens plants, but its role as the vector for Tomato Leaf Curl Virus (which causes severe stunting and yield loss with no cure) makes vector control the priority - use yellow sticky traps for monitoring, remove and destroy virus-infected plants immediately, and apply systemic insecticide early in the crop cycle before virus spread becomes severe.",
+    "weed": "Hand-weed or hoe at 20-25 and 40-45 days after transplanting, the periods of highest weed competition before the canopy closes. Plastic mulch significantly reduces weed pressure and also helps maintain consistent soil moisture, which as noted directly helps prevent blossom end rot and fruit cracking.",
+    "spray": "First sign of early/late blight symptoms: fungicide spray, repeated at 7-10 day intervals through the humid growing season, alternating fungicide classes to reduce resistance development. Flowering to fruiting: insecticide spray for fruit borer and whitefly based on trap counts and scouting, roughly every 10-14 days if pest pressure is sustained; prioritize whitefly control early in the season to prevent virus establishment before it can spread widely.",
+    "harvesting": "Harvest stage depends on market distance: mature-green or breaker stage (first blush of color) for distant markets that need transport time to ripen in transit, or vine-ripened full-red for local/immediate sale with better flavor. Typically 60-90 days after transplanting. Pick every 3-5 days throughout the extended harvest period as fruit ripens continuously on indeterminate varieties; handle gently to avoid bruising, which accelerates spoilage.",
+    "diseases": [
+      {
+        "class": "Tomato___Bacterial_spot",
+        "disease": "Bacterial Spot",
+        "type": "Bacterial",
+        "cause": "Caused by Xanthomonas species.",
+        "symptoms": "Small, water-soaked spots on leaves turning dark brown/black with a yellow halo; fruit develops raised, scabby dark spots.",
+        "favorable_conditions": "Warm, wet, humid weather, worsened by overhead irrigation and working in wet fields.",
+        "spread": "Spread by rain splash, contaminated tools/hands, and infected seed.",
+        "survival": "Survives on infected seed, crop debris, and volunteer plants between seasons.",
+        "prevention": "Use certified disease-free seed/transplants; avoid overhead watering and handling plants when wet; 2-3 year crop rotation.",
+        "cultural_control": [
+          "Use certified disease-free seed/transplants.",
+          "Avoid overhead watering.",
+          "Rotate away from solanaceous crops for 2-3 years."
+        ],
+        "biological_control": [
+          "No strong commercial biological option; copper remains the main organic-compatible tool."
+        ],
+        "chemical_control": {
+          "fungicide": "Copper-based bactericide (often with Mancozeb)",
+          "active_ingredient": "Copper oxychloride + Mancozeb",
+          "application": "0.2-0.3% spray solution at 7-10 day intervals from first symptoms."
+        },
+        "treatment": "Copper-based bactericide program combined with sanitation - bactericides slow spread rather than cure infected tissue.",
+        "spray": {
+          "when_to_spray": "At first symptoms.",
+          "frequency": "Every 7-10 days.",
+          "timing": "Before forecast rain.",
+          "precautions": "Avoid working in wet fields, which physically spreads bacteria on hands/tools between plants."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Tomato___Early_blight",
+        "disease": "Early Blight",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Alternaria solani.",
+        "symptoms": "Concentric target-ring brown spots on OLDER leaves first, spreading upward; dark leathery fruit spots near stem end.",
+        "favorable_conditions": "Warm (24-29°C) weather with periods of high humidity or dew.",
+        "spread": "Spores splash and blow from soil/debris and lower leaves onto new foliage.",
+        "survival": "Survives in soil and plant debris between seasons.",
+        "prevention": "2-3 year crop rotation away from tomato/potato; stake plants for air circulation; remove lower infected leaves promptly.",
+        "cultural_control": [
+          "Remove lower infected leaves promptly.",
+          "Stake/cage plants to improve air circulation.",
+          "Rotate away from tomato/potato family for 2-3 years."
+        ],
+        "biological_control": [
+          "Bacillus-based biofungicides offer partial suppression as part of an IPM program."
+        ],
+        "chemical_control": {
+          "fungicide": "Mancozeb or Chlorothalonil",
+          "active_ingredient": "Mancozeb 75% WP / Chlorothalonil 75% WP",
+          "application": "0.2-0.25% spray solution every 7-10 days."
+        },
+        "treatment": "Fungicide at first symptoms, repeated every 7-10 days, combined with removing lower infected leaves and staking for airflow.",
+        "spray": {
+          "when_to_spray": "At first symptoms on lower leaves.",
+          "frequency": "Every 7-10 days.",
+          "timing": "Consistent schedule once disease is present in the field.",
+          "precautions": "Prioritize coverage of lower/older foliage, where the disease starts and is most active."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Tomato___Late_blight",
+        "disease": "Late Blight",
+        "type": "Fungal (Oomycete)",
+        "cause": "Caused by Phytophthora infestans.",
+        "symptoms": "Rapidly expanding dark water-soaked lesions on leaves/stems with white fungal growth underside; large greasy brown fruit lesions.",
+        "favorable_conditions": "Cool (10-20°C), wet/humid weather - the most destructive tomato disease when conditions favor it.",
+        "spread": "Airborne spores spread extremely rapidly during cool humid weather; can destroy a crop within days.",
+        "survival": "Survives in infected transplants, volunteer plants, and nearby infected potato crops.",
+        "prevention": "Remove and destroy infected plants immediately; improve air circulation via staking/pruning; avoid overhead irrigation.",
+        "cultural_control": [
+          "Remove and destroy infected plants immediately to reduce spore spread.",
+          "Stake/prune for better air circulation.",
+          "Avoid overhead irrigation."
+        ],
+        "biological_control": [
+          "No significant commercial biological control effective against active outbreaks."
+        ],
+        "chemical_control": {
+          "fungicide": "Metalaxyl+Mancozeb (systemic) or Chlorothalonil",
+          "active_ingredient": "Metalaxyl-M + Mancozeb",
+          "application": "0.2-0.25% spray solution, applied BEFORE symptoms during high-risk weather."
+        },
+        "treatment": "Preventive fungicide is essential given how fast this disease spreads - once heavily established, control becomes very difficult.",
+        "spray": {
+          "when_to_spray": "BEFORE symptoms appear during high-risk weather forecasts (cool, humid).",
+          "frequency": "Every 7-10 days during high-risk periods.",
+          "timing": "Ahead of forecast wet/cool spells.",
+          "precautions": "Remove infected plants immediately once found - each infected plant becomes a spore source that can infect the whole field within days."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Tomato___Leaf_Mold",
+        "disease": "Leaf Mold",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Passalora fulva (Fulvia fulva), especially problematic in humid greenhouse cultivation.",
+        "symptoms": "Pale green to yellow spots on the upper leaf surface with olive-green to grayish-purple velvety fungal growth on the underside.",
+        "favorable_conditions": "High humidity (above 85%) with moderate temperatures, common in poorly ventilated greenhouses/polyhouses.",
+        "spread": "Airborne spores spread readily in enclosed, humid environments with poor air movement.",
+        "survival": "Survives on crop debris and can persist on greenhouse structures between seasons.",
+        "prevention": "Improve ventilation and reduce humidity through better spacing, pruning, and greenhouse airflow; use resistant varieties in protected cultivation.",
+        "cultural_control": [
+          "Improve greenhouse/polyhouse ventilation.",
+          "Increase plant spacing and prune for airflow.",
+          "Avoid overhead watering in enclosed structures."
+        ],
+        "biological_control": [
+          "No significant commercial biological option; ventilation management is the primary non-chemical control."
+        ],
+        "chemical_control": {
+          "fungicide": "Chlorothalonil or Mancozeb",
+          "active_ingredient": "Chlorothalonil 75% WP / Mancozeb 75% WP",
+          "application": "0.2-0.25% spray solution if humidity cannot be sufficiently reduced."
+        },
+        "treatment": "Reducing humidity is the most effective single intervention; fungicide is a supplement when ventilation improvements aren't sufficient.",
+        "spray": {
+          "when_to_spray": "At first symptoms if humidity remains high despite ventilation efforts.",
+          "frequency": "Every 10-14 days.",
+          "timing": "Alongside, not instead of, ventilation improvements.",
+          "precautions": "Fungicide alone rarely solves this problem in a poorly ventilated structure - address humidity first."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Tomato___Septoria_leaf_spot",
+        "disease": "Septoria Leaf Spot",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Septoria lycopersici.",
+        "symptoms": "Numerous small, circular spots with dark brown margins and lighter tan/gray centers, starting on lower leaves and progressing upward.",
+        "favorable_conditions": "Warm, humid, wet weather with extended leaf wetness.",
+        "spread": "Spores splash from infected debris and lower leaves onto new foliage during wet conditions.",
+        "survival": "Survives in infected plant debris and soil between seasons.",
+        "prevention": "Remove and destroy heavily infected lower leaves; practice crop rotation; avoid overhead irrigation.",
+        "cultural_control": [
+          "Remove and destroy heavily infected lower leaves.",
+          "Rotate crops away from tomato family.",
+          "Switch from overhead to drip irrigation."
+        ],
+        "biological_control": [
+          "Bacillus-based biofungicides offer partial suppression as part of an IPM program."
+        ],
+        "chemical_control": {
+          "fungicide": "Chlorothalonil or Mancozeb",
+          "active_ingredient": "Chlorothalonil 75% WP / Mancozeb 75% WP",
+          "application": "0.2-0.25% spray solution every 7-10 days in wet weather."
+        },
+        "treatment": "Fungicide at first symptoms, repeated every 7-10 days in wet weather, combined with removing infected lower leaves.",
+        "spray": {
+          "when_to_spray": "At first symptoms on lower leaves.",
+          "frequency": "Every 7-10 days in wet weather.",
+          "timing": "Before extended wet spells.",
+          "precautions": "This disease and early blight often co-occur - scout carefully to distinguish them, as timing/product choice can overlap."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Tomato___Spider_mites Two-spotted_spider_mite",
+        "disease": "Two-Spotted Spider Mite Infestation",
+        "type": "Pest (not a disease)",
+        "cause": "Caused by the pest Tetranychus urticae, a tiny arachnid feeding on leaf undersides.",
+        "symptoms": "Fine yellow/white stippling on leaves, leaves turning bronze/gray and drying in severe infestations; fine webbing on leaf undersides.",
+        "favorable_conditions": "Hot, dry weather (mites reproduce extremely fast in these conditions); drought-stressed plants are more susceptible.",
+        "spread": "Mites crawl between adjacent plants and can be carried by wind on fine silk threads over short distances.",
+        "survival": "Overwinters as adult females in plant debris and protected sites; reproduces continuously in warm weather/greenhouses.",
+        "prevention": "Avoid drought stress in plants; increase humidity around plants where feasible, since mites dislike humid conditions.",
+        "cultural_control": [
+          "Ensure plants are not drought-stressed - stressed plants are far more susceptible.",
+          "Increase ambient humidity where feasible.",
+          "Remove heavily infested leaves/plants early to limit spread."
+        ],
+        "biological_control": [
+          "Predatory mites (e.g., Phytoseiulus persimilis) are an effective biological control option, especially in protected cultivation."
+        ],
+        "chemical_control": {
+          "fungicide": "Not applicable - this is a pest, not a fungal disease",
+          "active_ingredient": "Miticide: Abamectin, or horticultural oil/insecticidal soap for light infestations",
+          "application": "As per label, targeting leaf undersides where mites feed."
+        },
+        "treatment": "Apply miticide at first sign of stippling since mite populations explode quickly in hot weather; combine with predatory mites for longer-term control in protected cultivation.",
+        "spray": {
+          "when_to_spray": "At first sign of leaf stippling.",
+          "frequency": "Repeat per label interval if infestation persists, typically 7-10 days.",
+          "timing": "Before populations build to damaging levels - mites reproduce very fast once established.",
+          "precautions": "Target leaf undersides directly, since that's where mites feed and reproduce; broad-spectrum insecticides can kill mite predators and worsen outbreaks."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Tomato___Target_Spot",
+        "disease": "Target Spot",
+        "type": "Fungal",
+        "cause": "Caused by the fungus Corynespora cassiicola.",
+        "symptoms": "Brown, circular spots with concentric rings (bullseye pattern) on leaves, stems, and fruit.",
+        "favorable_conditions": "Warm, humid weather with extended leaf wetness, similar to early blight conditions.",
+        "spread": "Spores splash from infected debris onto new foliage during wet conditions.",
+        "survival": "Survives in infected crop debris between seasons.",
+        "prevention": "Improve air circulation through staking/pruning; practice crop rotation away from susceptible hosts.",
+        "cultural_control": [
+          "Stake/prune for improved air circulation.",
+          "Rotate away from susceptible host crops.",
+          "Remove infected debris after harvest."
+        ],
+        "biological_control": [
+          "No significant commercial biological option available."
+        ],
+        "chemical_control": {
+          "fungicide": "Chlorothalonil or Azoxystrobin",
+          "active_ingredient": "Chlorothalonil 75% WP / Azoxystrobin 23% SC",
+          "application": "0.2-0.25% spray solution every 7-10 days in humid conditions."
+        },
+        "treatment": "Fungicide at first symptoms, repeated every 7-10 days in humid conditions, combined with improved airflow through the canopy.",
+        "spray": {
+          "when_to_spray": "At first symptoms.",
+          "frequency": "Every 7-10 days in humid conditions.",
+          "timing": "Before extended wet/humid spells.",
+          "precautions": "Often confused with early blight or septoria - correct identification matters for choosing the most effective product."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "disease": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+        "type": "Viral",
+        "cause": "A viral disease transmitted exclusively by the whitefly (Bemisia tabaci) vector.",
+        "symptoms": "Severe upward curling and yellowing of leaf margins, marked stunting of the whole plant, flower drop, drastically reduced fruit set.",
+        "favorable_conditions": "Presence and activity of whitefly populations, especially in warm climates.",
+        "spread": "Transmitted exclusively by whitefly feeding on infected plants and then healthy plants; whiteflies acquire the virus within minutes of feeding.",
+        "survival": "The virus persists systemically within an infected plant for its remaining life; whiteflies can also carry it between growing seasons on volunteer plants and weeds.",
+        "prevention": "Control whitefly populations with systemic insecticide from early in the crop cycle; use reflective/UV mulch to repel whiteflies; plant TYLCV-resistant varieties.",
+        "cultural_control": [
+          "Remove and destroy infected plants immediately to reduce the virus source.",
+          "Use reflective/UV mulch to repel whiteflies.",
+          "Remove weeds/volunteer plants that can harbor whitefly and virus between crops."
+        ],
+        "biological_control": [
+          "Encarsia formosa (parasitic wasp) and predatory beetles can help suppress whitefly populations as part of an IPM program, especially in protected cultivation."
+        ],
+        "chemical_control": {
+          "fungicide": "Not applicable - viral disease with no curative treatment",
+          "active_ingredient": "Systemic insecticide (imidacloprid) targets the whitefly VECTOR, not the virus itself",
+          "application": "Soil drench or foliar spray from early in the crop cycle, before whitefly populations build."
+        },
+        "treatment": "No cure exists once a plant is infected - management is entirely preventive/vector-focused; remove infected plants immediately to reduce further spread.",
+        "spray": {
+          "when_to_spray": "From early in the crop cycle, before whitefly populations establish.",
+          "frequency": "Per label interval, typically every 15-20 days for systemic products.",
+          "timing": "As early as possible in the crop cycle - once virus spreads, spraying no longer helps already-infected plants.",
+          "precautions": "Early-season vector control is far more valuable than late-season spraying, since damage is already done once plants show symptoms."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      },
+      {
+        "class": "Tomato___Tomato_mosaic_virus",
+        "disease": "Tomato Mosaic Virus (ToMV)",
+        "type": "Viral",
+        "cause": "A highly stable and contagious virus spread mechanically through contaminated hands, tools, and infected seed.",
+        "symptoms": "Light and dark green mottled/mosaic pattern on leaves, leaf distortion and curling, stunted growth, mottled or uneven fruit ripening.",
+        "favorable_conditions": "Spreads through physical contact and contaminated tools/hands during activities like pruning, staking, or handling - not weather-dependent.",
+        "spread": "Spreads mechanically via contaminated hands, tools, and infected seed; NOT primarily insect-transmitted, unlike TYLCV.",
+        "survival": "Extremely stable virus that can survive for extended periods on surfaces, tools, and in soil debris between seasons.",
+        "prevention": "Use certified virus-free seed and resistant varieties; disinfect tools and hands between handling different plants.",
+        "cultural_control": [
+          "Disinfect tools and hands (dilute bleach or trisodium phosphate solution) between handling different plants.",
+          "Use certified virus-free seed.",
+          "Remove and destroy infected plants immediately to prevent mechanical spread."
+        ],
+        "biological_control": [
+          "No biological control available for a mechanically-spread virus of this kind."
+        ],
+        "chemical_control": {
+          "fungicide": "Not applicable - viral disease with no curative chemical treatment",
+          "active_ingredient": "N/A",
+          "application": "N/A - management is entirely sanitation-based."
+        },
+        "treatment": "No cure exists once infected - remove and destroy infected plants immediately and disinfect tools/hands rigorously to prevent mechanical spread to healthy plants.",
+        "spray": {
+          "when_to_spray": "N/A - no spray program controls this virus; sanitation is the only management tool.",
+          "frequency": "N/A",
+          "timing": "N/A",
+          "precautions": "Disinfect tools between EVERY plant when working in a field with known ToMV history, especially during pruning/staking/handling operations."
+        },
+        "in_trained_model": true,
+        "model_note": "Part of the 38 trained PlantVillage disease-detection classes - the image model can identify this directly."
+      }
+    ]
+  }
+]
