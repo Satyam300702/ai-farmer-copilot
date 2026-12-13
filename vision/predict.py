@@ -1,21 +1,32 @@
-﻿import json
+﻿
+import json
 from pathlib import Path
 
 import cv2
 import numpy as np
 import tensorflow as tf
+from huggingface_hub import hf_hub_download
 
 
 VISION_DIR = Path(__file__).resolve().parent
 
-MODEL_PATH = VISION_DIR / "plant_disease_resnet50.keras"
+MODEL_REPO_ID = "singhjii1330/ai-farmer-copilot-resnet50"
+MODEL_FILENAME = "plant_disease_resnet50.keras"
+
 CLASS_NAMES_PATH = VISION_DIR / "class_names.json"
 
+
+# Download model from Hugging Face (uses local cache if available)
+MODEL_PATH = hf_hub_download(
+    repo_id=MODEL_REPO_ID,
+    filename=MODEL_FILENAME,
+    repo_type="model"
+)
 
 # Load model
 model = tf.keras.models.load_model(MODEL_PATH)
 
-print("Model loaded successfully")
+print("Model loaded successfully from Hugging Face")
 
 
 # Load class names
