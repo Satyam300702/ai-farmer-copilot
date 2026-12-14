@@ -1,7 +1,6 @@
 
 import json
 import os
-import time
 from pathlib import Path
 
 import requests
@@ -12,13 +11,15 @@ SPACE_URL = os.getenv(
     "https://singhjii1330-ai-farmer-copilot-vision.hf.space"
 ).rstrip("/")
 
+HF_TOKEN = os.getenv("HF_TOKEN")
+
+HF_HEADERS = (
+    {"Authorization": f"Bearer {HF_TOKEN}"}
+    if HF_TOKEN else {}
+)
+
 
 def predict_disease_remote(image_path: str):
-    """
-    Upload an image to the Hugging Face Space and
-    return (classifier_class, confidence).
-    Confidence is returned as a fraction between 0 and 1.
-    """
 
     image_file = Path(image_path)
 
@@ -27,12 +28,13 @@ def predict_disease_remote(image_path: str):
             f"Image not found: {image_path}"
         )
 
+    # Step 1: Upload image
     upload_url = f"{SPACE_URL}/gradio_api/upload"
 
-    # Step 1: Upload image
     with image_file.open("rb") as image:
         response = requests.post(
             upload_url,
+            headers=HF_HEADERS,
             files={
                 "files": (
                     image_file.name,
@@ -48,7 +50,9 @@ def predict_disease_remote(image_path: str):
     uploaded_files = response.json()
 
     if not uploaded_files:
-        raise RuntimeError("Hugging Face image upload failed")
+        raise RuntimeError(
+            "Hugging Face image upload failed"
+        )
 
     uploaded_path = uploaded_files[0]
 
@@ -68,6 +72,7 @@ def predict_disease_remote(image_path: str):
 
     response = requests.post(
         predict_url,
+        headers=HF_HEADERS,
         json=payload,
         timeout=120
     )
@@ -80,6 +85,7 @@ def predict_disease_remote(image_path: str):
         raise RuntimeError(
             "No event_id returned by Hugging Face Space"
         )
+
     # Step 3: Get prediction result through SSE
     result_url = (
         f"{SPACE_URL}/gradio_api/call/predict_disease/{event_id}"
@@ -87,6 +93,7 @@ def predict_disease_remote(image_path: str):
 
     with requests.get(
         result_url,
+        headers=HF_HEADERS,
         stream=True,
         timeout=(30, 180)
     ) as response:
@@ -97,6 +104,7 @@ def predict_disease_remote(image_path: str):
         current_event = None
 
         for line in response.iter_lines(decode_unicode=True):
+
             if not line:
                 continue
 
@@ -116,7 +124,6 @@ def predict_disease_remote(image_path: str):
         raise RuntimeError(
             "No prediction result received from Hugging Face"
         )
-
 
     output = (
         result_data[0]
