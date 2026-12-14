@@ -16,7 +16,7 @@ from fastapi.responses import JSONResponse
 
 from langchain_core.messages import HumanMessage, AIMessage
 
-from agent.graph import graph, conn
+from agent.graph import graph, pool
 
 
 # =========================================================
@@ -35,14 +35,14 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-   allow_origins=[
-    "http://127.0.0.1:5500",
-    "http://localhost:5500",
-    "http://127.0.0.1:5501",
-    "http://localhost:5501",
-    "null",
-    "https://ai-farmer-copilot-b3slx749gd9vyosw6zgexm.streamlit.app",
-],
+    allow_origins=[
+        "http://127.0.0.1:5500",
+        "http://localhost:5500",
+        "http://127.0.0.1:5501",
+        "http://localhost:5501",
+        "null",
+        "https://ai-farmer-copilot-b3slx749gd9vyosw6zgexm.streamlit.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -68,7 +68,6 @@ ALLOWED_IMAGE_TYPES = {
 
 @app.get("/")
 def root():
-
     return {
         "message": "AI Farmer Copilot backend is running"
     }
@@ -102,7 +101,6 @@ async def chat(
         if image:
 
             if image.content_type not in ALLOWED_IMAGE_TYPES:
-
                 raise HTTPException(
                     status_code=400,
                     detail="Only JPG, JPEG and PNG images are allowed"
@@ -111,7 +109,6 @@ async def chat(
             data = await image.read()
 
             if len(data) > MAX_IMAGE_SIZE:
-
                 raise HTTPException(
                     status_code=400,
                     detail="Image size must be less than 5 MB"
@@ -124,7 +121,6 @@ async def chat(
             )[1].lower()
 
             if extension not in {".jpg", ".jpeg", ".png"}:
-
                 extension = (
                     ".png"
                     if image.content_type == "image/png"
@@ -198,7 +194,6 @@ async def chat(
         )
 
     finally:
-
         print("Chat request completed")
 
 
@@ -211,25 +206,28 @@ def get_chat_threads():
 
     try:
 
-        with conn.cursor() as cur:
+        # Get a healthy connection from the pool
+        with pool.connection() as conn:
 
-            cur.execute("""
-                SELECT
-                    thread_id,
-                    MAX(checkpoint->>'ts') AS last_updated,
-                    COUNT(*) AS checkpoint_count
+            with conn.cursor() as cur:
 
-                FROM checkpoints
+                cur.execute("""
+                    SELECT
+                        thread_id,
+                        MAX(checkpoint->>'ts') AS last_updated,
+                        COUNT(*) AS checkpoint_count
 
-                WHERE thread_id ~*
-                '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
+                    FROM checkpoints
 
-                GROUP BY thread_id
+                    WHERE thread_id ~*
+                    '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
 
-                ORDER BY MAX(checkpoint->>'ts') DESC
-            """)
+                    GROUP BY thread_id
 
-            rows = cur.fetchall()
+                    ORDER BY MAX(checkpoint->>'ts') DESC
+                """)
+
+                rows = cur.fetchall()
 
         threads = []
 
@@ -312,7 +310,6 @@ def get_chat_history(thread_id: str):
                 text_content = "\n".join(text_parts)
 
             else:
-
                 text_content = str(content)
 
             history.append({

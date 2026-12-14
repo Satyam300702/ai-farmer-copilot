@@ -3,7 +3,8 @@ from langchain_core.messages import HumanMessage
 from langgraph.checkpoint.postgres import PostgresSaver
 from rag.config import DATABASE_URL
 from agent.state import FarmerState
-from psycopg import Connection
+from psycopg_pool import ConnectionPool
+
 from psycopg.rows import dict_row
 from dotenv import load_dotenv
 from agent.node import (
@@ -197,23 +198,21 @@ builder.add_edge(
 
 
 
-conn = Connection.connect(
+pool = ConnectionPool(
     POSTGRES_URL,
-    autocommit=True,
-    row_factory=dict_row,
-    prepare_threshold=0
+    min_size=1,
+    max_size=5,
+    kwargs={
+        "autocommit": True,
+        "row_factory": dict_row,
+        "prepare_threshold": 0
+    },
+    open=False
 )
 
+pool.open(wait=True)
 
-checkpointer = PostgresSaver(conn)
-
-
-
+checkpointer = PostgresSaver(pool)
 checkpointer.setup()
 
-
-
-graph = builder.compile(
-    checkpointer=checkpointer
-)
-
+graph = builder.compile(checkpointer=checkpointer)
