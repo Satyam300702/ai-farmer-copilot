@@ -75,7 +75,7 @@ DISEASE: {disease_name}
                         "crop": crop,
                         "category": "disease",
                         "topic": "symptoms and management",
-                        "disease": disease_name,
+                        "disease": disease_name.strip().lower(),
                         "source": CROP_KNOWLEDGE_PATH,
                     },
                 )

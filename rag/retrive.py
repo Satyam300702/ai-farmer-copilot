@@ -58,7 +58,7 @@ def retrieve_documents(
 
     # Disease filter
     if disease:
-        filters["disease"] = disease.strip()
+        filters["disease"] = disease.strip().lower()
 
     # Combine metadata filters
     if len(filters) == 1:
