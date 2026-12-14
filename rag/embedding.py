@@ -10,14 +10,15 @@ from langchain_core.embeddings import Embeddings
 
 
 MODEL_ID = "sentence-transformers/all-MiniLM-L6-v2"
+
 MAX_SEQ_LENGTH = 256
-BATCH_SIZE = 32
+BATCH_SIZE = 4
 
 
 class OnnxSentenceEmbeddings(Embeddings):
 
     def __init__(self):
-        print("Loading lightweight ONNX embedding model...")
+        print("Loading memory-optimized ONNX embedding model...")
 
         model_path = hf_hub_download(
             repo_id=MODEL_ID,
@@ -35,8 +36,17 @@ class OnnxSentenceEmbeddings(Embeddings):
         )
 
         options = ort.SessionOptions()
+
+        # Reduce ONNX Runtime memory usage
         options.intra_op_num_threads = 1
         options.inter_op_num_threads = 1
+        options.execution_mode = ort.ExecutionMode.ORT_SEQUENTIAL
+        options.graph_optimization_level = (
+            ort.GraphOptimizationLevel.ORT_ENABLE_BASIC
+        )
+
+        options.enable_cpu_mem_arena = False
+        options.enable_mem_pattern = False
 
         self.session = ort.InferenceSession(
             model_path,
@@ -46,7 +56,7 @@ class OnnxSentenceEmbeddings(Embeddings):
 
         self.output_name = self.session.get_outputs()[0].name
 
-        print("ONNX embedding model loaded successfully.")
+        print("Memory-optimized ONNX model loaded successfully.")
 
     def _encode(self, texts):
 
@@ -96,7 +106,6 @@ class OnnxSentenceEmbeddings(Embeddings):
             )[0]
 
             mask = attention_mask.astype(np.float32)
-
             mask = np.expand_dims(mask, axis=-1)
 
             embeddings = (
@@ -114,20 +123,26 @@ class OnnxSentenceEmbeddings(Embeddings):
 
             all_embeddings.extend(embeddings.tolist())
 
+            # Release temporary batch arrays
+            del input_ids
+            del attention_mask
+            del token_type_ids
+            del outputs
+            del mask
+            del embeddings
+
         return all_embeddings
 
     def embed_documents(self, texts):
-
         return self._encode(texts)
 
     def embed_query(self, text):
-
         return self._encode([text])[0]
 
 
 @lru_cache(maxsize=1)
 def get_embeddings():
 
-    print("Initializing ONNX embeddings...")
+    print("Initializing memory-optimized ONNX embeddings...")
 
     return OnnxSentenceEmbeddings()
