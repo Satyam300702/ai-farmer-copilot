@@ -1,10 +1,10 @@
 ﻿
 import json
 from pathlib import Path
+from functools import lru_cache
 
 import cv2
 import numpy as np
-import tensorflow as tf
 from huggingface_hub import hf_hub_download
 
 
@@ -16,22 +16,28 @@ MODEL_FILENAME = "plant_disease_resnet50.keras"
 CLASS_NAMES_PATH = VISION_DIR / "class_names.json"
 
 
-# Download model from Hugging Face (uses local cache if available)
-MODEL_PATH = hf_hub_download(
-    repo_id=MODEL_REPO_ID,
-    filename=MODEL_FILENAME,
-    repo_type="model"
-)
-
-# Load model
-model = tf.keras.models.load_model(MODEL_PATH)
-
-print("Model loaded successfully from Hugging Face")
-
-
-# Load class names
+# Load class names without loading TensorFlow
 with open(CLASS_NAMES_PATH, "r", encoding="utf-8") as f:
     class_names = json.load(f)
+
+
+@lru_cache(maxsize=1)
+def load_model():
+    """Download and load the model only when prediction is requested."""
+
+    import tensorflow as tf
+
+    model_path = hf_hub_download(
+        repo_id=MODEL_REPO_ID,
+        filename=MODEL_FILENAME,
+        repo_type="model"
+    )
+
+    model = tf.keras.models.load_model(model_path)
+
+    print("Model loaded successfully from Hugging Face")
+
+    return model
 
 
 def predict_disease(image_path):
@@ -47,6 +53,8 @@ def predict_disease(image_path):
     image = cv2.resize(image, (224, 224))
     image = np.asarray(image, dtype=np.float32)
     image = np.expand_dims(image, axis=0)
+
+    model = load_model()
 
     prediction = model.predict(image, verbose=0)
 
