@@ -1,5 +1,6 @@
+
 from agent.state import FarmerState
-from vision.predict import predict_disease
+from vision.hf_client import predict_disease_remote
 from vision.disease_query import get_disease_document
 
 
@@ -7,11 +8,7 @@ def vision_node(state: FarmerState):
     print(">>> VISION NODE EXECUTED <<<")
     print(">>> STATE IMAGE PATH:", repr(state.get("image_path")))
 
-
-
     image_path = state.get("image_path")
-
-
 
     if not image_path:
         return {
@@ -19,34 +16,34 @@ def vision_node(state: FarmerState):
             "disease": None,
             "confidence": None,
             "crop": None,
-            "vision_error":"No image was provided"
+            "vision_error": "No image was provided"
         }
-        
+
     try:
         print("Image:", image_path)
 
-        classifier_class, confidence = predict_disease(
+        classifier_class, confidence = predict_disease_remote(
             image_path
         )
+
         print("Predicted class:", repr(classifier_class))
         print("Confidence:", confidence)
 
         disease_doc = get_disease_document(
             classifier_class
         )
-        
-        print("Disease document:", disease_doc)
-        
-        if disease_doc is None:
 
+        print("Disease document:", disease_doc)
+
+        if disease_doc is None:
             return {
                 "classifier_class": classifier_class,
                 "disease": None,
                 "confidence": confidence,
                 "crop": None,
-                "vision_error":(
-                   f"No disease information found for "
-                   f"classifier class: {classifier_class}"
+                "vision_error": (
+                    f"No disease information found for "
+                    f"classifier class: {classifier_class}"
                 )
             }
 
@@ -58,15 +55,16 @@ def vision_node(state: FarmerState):
             "classifier_class": classifier_class,
             "disease": disease,
             "confidence": confidence,
-            "vision_error":None
+            "vision_error": None
         }
+
     except Exception as e:
-        print("Vision error:",e)
-        
+        print("Vision error:", e)
+
         return {
-            "classifier_class":None,
-            "disease":None,
-            "confidence":None,
-            "crop":None,
-            "vision_error":str(e)
+            "classifier_class": None,
+            "disease": None,
+            "confidence": None,
+            "crop": None,
+            "vision_error": str(e)
         }
